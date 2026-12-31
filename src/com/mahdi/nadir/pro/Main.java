@@ -38,7 +38,7 @@ public class Main extends Activity {
         header.setPadding(16, 56, 16, 16);
 
         TextView appName = new TextView(this);
-        appName.setText("NADIR PRO");
+        appName.setText("MAHDI-AI-PRO");
         appName.setTextSize(24f);
         appName.setTypeface(Typeface.DEFAULT_BOLD);
         appName.setTextColor(Color.parseColor("#22D3EE"));
@@ -134,7 +134,7 @@ public class Main extends Activity {
         box.setPadding(20, 20, 20, 20);
 
         TextView welcome = new TextView(this);
-        welcome.setText("مرحباً في Nadir Pro");
+        welcome.setText("مرحباً في MAHDI-AI-PRO");
         welcome.setTextSize(28f);
         welcome.setTypeface(Typeface.DEFAULT_BOLD);
         welcome.setTextColor(Color.WHITE);
