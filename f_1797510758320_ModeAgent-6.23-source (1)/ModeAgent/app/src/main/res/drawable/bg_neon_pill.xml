@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- زر صغير نيوني (تحميل / تثبيت / إرسال) -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="?attr/cNeon"/>
+            <corners android:radius="50dp"/>
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:type="linear" android:angle="315"
+                android:startColor="?attr/cNeon" android:endColor="?attr/cNeon2"/>
+            <corners android:radius="50dp"/>
+            <stroke android:width="1dp" android:color="?attr/cNeonHi"/>
+        </shape>
+    </item>
+</selector>

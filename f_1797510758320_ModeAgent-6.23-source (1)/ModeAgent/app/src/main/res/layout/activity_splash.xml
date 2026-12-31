@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- شاشة البداية: بتضمن إن أول إطار واضح ومش سودا -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/splashRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="30dp">
+
+        <!-- الأيقونة الحقيقية للتطبيق (نفس اللي على الشاشة الرئيسية) -->
+        <ImageView
+            android:layout_width="124dp"
+            android:layout_height="124dp"
+            android:src="@mipmap/ic_launcher"
+            android:contentDescription="Mode Agent"
+            android:elevation="14dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Mode Agent"
+            android:textColor="?attr/cText"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.02"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="وكيل بيبني تطبيقات ويبعتّها APK"
+            android:textColor="?attr/cMuted2"
+            android:textSize="12sp"/>
+
+        <ProgressBar
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:layout_marginTop="30dp"
+            android:indeterminateTint="?attr/cNeon"/>
+
+        <TextView
+            android:id="@+id/splashMsg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="بنجهّز التطبيق…"
+            android:textColor="?attr/cMuted"
+            android:textSize="12sp"/>
+    </LinearLayout>
+</FrameLayout>

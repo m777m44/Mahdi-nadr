@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- ============ البحث ============ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_search"
+            android:layout_marginStart="14dp"
+            android:layout_marginEnd="14dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="11dp"
+            android:paddingStart="15dp"
+            android:paddingEnd="7dp"
+            android:minHeight="50dp">
+
+            <ImageView
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:src="@drawable/ic_search"
+                android:tint="?attr/cMuted2"
+                android:contentDescription="بحث"/>
+
+            <EditText
+                android:id="@+id/searchInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="10dp"
+                android:background="@null"
+                android:hint="ابحث في محادثاتك…"
+                android:textColorHint="?attr/cMuted2"
+                android:textColor="?attr/cText"
+                android:textSize="14sp"
+                android:paddingTop="14dp"
+                android:paddingBottom="14dp"
+                android:includeFontPadding="false"
+                android:inputType="text"
+                android:maxLines="1"/>
+
+            <ImageButton
+                android:id="@+id/btnClearSearch"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/bg_icon_btn"
+                android:padding="9dp"
+                android:src="@drawable/ic_close"
+                android:tint="?attr/cMuted2"
+                android:focusable="false"
+                android:visibility="gone"
+                android:contentDescription="مسح"/>
+        </LinearLayout>
+
+        <!-- ============ أزرار سريعة ============ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:paddingBottom="11dp">
+
+            <TextView
+                android:id="@+id/qaNew"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_btn_primary"
+                android:gravity="center"
+                android:text="＋ محادثة جديدة"
+                android:textColor="?attr/cOnBrand"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:includeFontPadding="false"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"/>
+
+            <TextView
+                android:id="@+id/qaSync"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_btn_ghost"
+                android:gravity="center"
+                android:text="☁️ مزامنة"
+                android:textColor="?attr/cText"
+                android:textSize="12sp"
+                android:maxLines="1"
+                android:includeFontPadding="false"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"/>
+
+            <TextView
+                android:id="@+id/qaFiles"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_btn_ghost"
+                android:gravity="center"
+                android:text="📦 الملفات"
+                android:textColor="?attr/cText"
+                android:textSize="12sp"
+                android:maxLines="1"
+                android:includeFontPadding="false"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"/>
+        </LinearLayout>
+
+        <!-- ============ الإحصاءات ============ -->
+        <LinearLayout
+            android:id="@+id/statsRow"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="12dp">
+
+            <TextView
+                android:id="@+id/statConvs"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_pill"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:paddingTop="5dp"
+                android:paddingBottom="5dp"
+                android:textColor="?attr/cText2"
+                android:textSize="10.5sp"
+                android:text="💬 0 محادثة"/>
+
+            <TextView
+                android:id="@+id/statFiles"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="7dp"
+                android:background="@drawable/bg_pill"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:paddingTop="5dp"
+                android:paddingBottom="5dp"
+                android:textColor="?attr/cText2"
+                android:textSize="10.5sp"
+                android:text="📦 0 ملف"/>
+
+            <TextView
+                android:id="@+id/statApk"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="7dp"
+                android:background="@drawable/bg_pill_brand"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:paddingTop="5dp"
+                android:paddingBottom="5dp"
+                android:textColor="?attr/cNeon"
+                android:textSize="10.5sp"
+                android:text="📱 0 APK"
+                android:visibility="gone"/>
+        </LinearLayout>
+
+        <!-- ============ القائمة ============ -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <ListView
+                android:id="@+id/convList"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:paddingTop="2dp"
+                android:paddingBottom="96dp"
+                android:clipToPadding="false"
+                android:divider="@null"
+                android:dividerHeight="9dp"
+                android:descendantFocusability="blocksDescendants"
+                android:scrollbars="none"
+                android:listSelector="@android:color/transparent"/>
+
+            <!-- حالة فاضية -->
+            <LinearLayout
+                android:id="@+id/emptyState"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:layout_gravity="center"
+                android:layout_marginStart="26dp"
+                android:layout_marginEnd="26dp"
+                android:padding="26dp"
+                android:background="@drawable/bg_glass"
+                android:elevation="3dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="82dp"
+                    android:layout_height="82dp"
+                    android:background="@drawable/bg_avatar"
+                    android:gravity="center"
+                    android:text="🤖"
+                    android:textSize="36sp"
+                    android:includeFontPadding="false"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:text="ابدأ أول محادثة"
+                    android:textColor="?attr/cText"
+                    android:textSize="17sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center"
+                    android:lineSpacingExtra="6dp"
+                    android:text="اضغط ＋ واطلب أي تطبيق — الوكيل يبنيه ويبعتلك الـ APK.\nكل محادثة وملفاتها بتتحفظ في حسابك تلقائي."
+                    android:textColor="?attr/cMuted2"
+                    android:textSize="12.5sp"/>
+
+                <TextView
+                    android:id="@+id/emptyCta"
+                    android:layout_width="wrap_content"
+                    android:layout_height="46dp"
+                    android:layout_marginTop="20dp"
+                    android:background="@drawable/bg_btn_primary"
+                    android:gravity="center"
+                    android:paddingStart="22dp"
+                    android:paddingEnd="22dp"
+                    android:text="＋ ابدأ أول محادثة"
+                    android:textColor="?attr/cOnBrand"
+                    android:textSize="13sp"
+                    android:textStyle="bold"/>
+            </LinearLayout>
+
+            <!-- زر ➕ محادثة جديدة -->
+            <ImageButton
+                android:id="@+id/fabNew"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_gravity="bottom|end"
+                android:layout_marginStart="18dp"
+                android:layout_marginEnd="18dp"
+                android:layout_marginBottom="18dp"
+                android:background="@drawable/bg_fab"
+                android:padding="15dp"
+                android:src="@drawable/ic_add"
+                android:tint="?attr/cOnBrand"
+                android:elevation="10dp"
+                android:focusable="false"
+                android:contentDescription="محادثة جديدة"/>
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>

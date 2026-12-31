@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- عارض/محرّر PDF الداخلي — منظّم: شريط علوي (هوية + إجراءات) · منطقة العرض · شريط سفلي (تكبير + تنقّل + إجراء) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_app">
+
+    <!-- ================= الشريط العلوي: الهوية + الإجراءات ================= -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="56dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_topbar"
+        android:paddingStart="10dp"
+        android:paddingEnd="8dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp">
+
+        <ImageView
+            android:id="@+id/pdfBack"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:src="@drawable/ic_back"
+            android:tint="?attr/cText2"
+            android:padding="8dp"
+            android:background="@drawable/bg_icon_btn"
+            android:contentDescription="رجوع"/>
+
+        <!-- العنوان + سطر الوصف (الحجم وعدد الصفحات) -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="8dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/pdfTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="عارض PDF"
+                android:textColor="?attr/cText"
+                android:textSize="13.5sp"
+                android:textStyle="bold"
+                android:maxLines="1"
+                android:ellipsize="middle"/>
+
+            <TextView
+                android:id="@+id/pdfSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:text="—"
+                android:textColor="?attr/cMuted2"
+                android:textSize="9.5sp"
+                android:maxLines="1"
+                android:ellipsize="end"/>
+        </LinearLayout>
+
+        <!-- قائمة الإجراءات الإضافية -->
+        <TextView
+            android:id="@+id/pdfMore"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:gravity="center"
+            android:text="⋯"
+            android:textColor="?attr/cMuted2"
+            android:textSize="16sp"
+            android:background="@drawable/bg_icon_btn"
+            android:contentDescription="المزيد"/>
+    </LinearLayout>
+
+    <!-- ================= منطقة العرض ================= -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_margin="10dp"
+        android:background="@drawable/bg_glass">
+
+        <HorizontalScrollView
+            android:id="@+id/pdfHS"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true"
+            android:scrollbars="none">
+
+            <ScrollView
+                android:id="@+id/pdfVS"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:fillViewport="true"
+                android:scrollbars="none">
+
+                <ImageView
+                    android:id="@+id/pdfImg"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:contentDescription="صفحة PDF"/>
+            </ScrollView>
+        </HorizontalScrollView>
+
+        <!-- شارة «فيه ملاحظة» على الصفحة الحالية -->
+        <TextView
+            android:id="@+id/pdfNoteBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|start"
+            android:layout_margin="10dp"
+            android:paddingStart="9dp"
+            android:paddingEnd="9dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:background="@drawable/bg_neon_pill"
+            android:text="📝 فيها ملاحظة"
+            android:textColor="?attr/cOnBrand"
+            android:textSize="9.5sp"
+            android:textStyle="bold"
+            android:visibility="gone"/>
+
+        <TextView
+            android:id="@+id/pdfMsg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:padding="24dp"
+            android:textColor="?attr/cMuted2"
+            android:textSize="12sp"
+            android:visibility="gone"
+            android:lineSpacingExtra="4dp"/>
+    </FrameLayout>
+
+    <!-- ================= الشريط السفلي: تكبير + تنقّل + إجراء ================= -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="50dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_tabbar"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp">
+
+        <!-- مجموعة التكبير -->
+        <TextView
+            android:id="@+id/pdfZoomOut"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:gravity="center"
+            android:text="−"
+            android:textColor="?attr/cText2"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:background="@drawable/bg_icon_btn"
+            android:contentDescription="تصغير"/>
+
+        <TextView
+            android:id="@+id/pdfZoomLabel"
+            android:layout_width="42dp"
+            android:layout_height="30dp"
+            android:gravity="center"
+            android:text="100%"
+            android:textColor="?attr/cText2"
+            android:textSize="10sp"
+            android:background="@drawable/bg_icon_btn"
+            android:contentDescription="نسبة التكبير"/>
+
+        <TextView
+            android:id="@+id/pdfZoomIn"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:gravity="center"
+            android:text="+"
+            android:textColor="?attr/cText2"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:background="@drawable/bg_icon_btn"
+            android:contentDescription="تكبير"/>
+
+        <!-- فاصل: التكبير مجموعة والتنقّل بين الصفحات مجموعة -->
+        <View
+            android:layout_width="1dp"
+            android:layout_height="20dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="8dp"
+            android:background="?attr/cLine"/>
+
+        <!-- مجموعة التنقّل بين الصفحات -->
+        <TextView
+            android:id="@+id/pdfPrev"
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:layout_marginStart="6dp"
+            android:gravity="center"
+            android:paddingStart="11dp"
+            android:paddingEnd="11dp"
+            android:background="@drawable/bg_chip"
+            android:text="السابق"
+            android:textColor="?attr/cText2"
+            android:textSize="10.5sp"/>
+
+        <TextView
+            android:id="@+id/pdfPage"
+            android:layout_width="0dp"
+            android:layout_height="30dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textColor="?attr/cNeon"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:background="@drawable/bg_icon_btn"
+            android:contentDescription="الانتقال لصفحة"/>
+
+        <TextView
+            android:id="@+id/pdfNext"
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:gravity="center"
+            android:paddingStart="11dp"
+            android:paddingEnd="11dp"
+            android:background="@drawable/bg_chip"
+            android:text="التالي"
+            android:textColor="?attr/cText2"
+            android:textSize="10.5sp"/>
+
+        <!-- الإجراء الأساسي: ملاحظة على الصفحة -->
+        <TextView
+            android:id="@+id/pdfNote"
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:layout_marginStart="6dp"
+            android:gravity="center"
+            android:paddingStart="11dp"
+            android:paddingEnd="11dp"
+            android:background="@drawable/bg_chip"
+            android:text="ملاحظة"
+            android:textColor="?attr/cText2"
+            android:textSize="10.5sp"/>
+    </LinearLayout>
+</LinearLayout>

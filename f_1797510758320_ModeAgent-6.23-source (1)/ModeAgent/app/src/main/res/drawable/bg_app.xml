@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  خلفية التطبيق: تدرّج عميق + هالتين نيون.
+
+  ملحوظة مهمة: الهالات دي اتعملت بالكود في AppBg.java مش هنا.
+  السبب: android:gradientRadius بيتقرا في الفريم ورك بـ TypedArray.getFloat()،
+  وأي قيمة dp (زي 160dp) بترجّع 0 → RadialGradient بنصف قطر 0 →
+  IllegalArgumentException: radius must be > 0 على أندرويد 7/8/9 (API 24-28).
+  ولأن الخلفية كانت windowBackground، الأندرويد كان بيبلع الاستثناء في سكات
+  فتبان الشاشة سودا من غير أي رسالة.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:type="linear" android:angle="270"
+                android:startColor="?attr/cBg" android:endColor="?attr/cBgDeep"/>
+        </shape>
+    </item>
+</layer-list>

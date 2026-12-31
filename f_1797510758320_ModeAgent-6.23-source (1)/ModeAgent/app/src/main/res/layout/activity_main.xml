@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:fitsSystemWindows="true">
+
+        <!-- ==================== الشريط العلوي ==================== -->
+        <LinearLayout
+            android:id="@+id/topBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:minHeight="62dp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:background="@drawable/bg_topbar">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:layout_marginEnd="4dp"
+                android:background="@drawable/bg_icon_btn"
+                android:padding="10dp"
+                android:src="@drawable/ic_back"
+                android:contentDescription="رجوع"
+                android:visibility="gone"
+                android:tint="?attr/cText"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:paddingStart="8dp"
+                android:paddingEnd="4dp">
+
+                <TextView
+                    android:id="@+id/barTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Mode Agent"
+                    android:textColor="?attr/cText"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.01"
+                    android:maxLines="1"
+                    android:ellipsize="end"/>
+
+                <TextView
+                    android:id="@+id/barSub"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text=""
+                    android:textColor="?attr/cMuted2"
+                    android:textSize="10.5sp"
+                    android:fontFamily="monospace"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    android:visibility="gone"/>
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/btnSync"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:background="@drawable/bg_icon_btn"
+                android:padding="10dp"
+                android:src="@drawable/ic_sync"
+                android:contentDescription="مزامنة"
+                android:tint="?attr/cText2"/>
+
+            <ImageButton
+                android:id="@+id/btnChatMenu"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:background="@drawable/bg_icon_btn"
+                android:padding="10dp"
+                android:src="@drawable/ic_more"
+                android:contentDescription="خيارات المحادثة"
+                android:tint="?attr/cText2"
+                android:visibility="gone"/>
+
+            <ImageButton
+                android:id="@+id/btnMenu"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:background="@drawable/bg_icon_btn"
+                android:padding="10dp"
+                android:src="@drawable/ic_more"
+                android:contentDescription="خيارات"
+                android:tint="?attr/cText2"/>
+        </LinearLayout>
+
+        <!-- ==================== شريط تقدم الرفع ==================== -->
+        <LinearLayout
+            android:id="@+id/uploadWrap"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="14dp"
+            android:layout_marginEnd="14dp"
+            android:layout_marginTop="10dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="11dp"
+            android:paddingBottom="11dp"
+            android:visibility="gone"
+            android:background="@drawable/bg_glass_2"
+            android:elevation="3dp">
+
+            <TextView
+                android:id="@+id/uploadText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="?attr/cMuted"
+                android:textSize="11sp"
+                android:text="بنرفع الملف…"/>
+
+            <ProgressBar
+                android:id="@+id/uploadBar"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="6dp"
+                android:layout_marginTop="7dp"
+                android:max="100"
+                android:progress="0"
+                android:progressTint="?attr/cNeon"
+                android:progressBackgroundTint="?attr/cGlassLine"/>
+        </LinearLayout>
+
+        <!-- ==================== شريط الحالة ==================== -->
+        <LinearLayout
+            android:id="@+id/statusBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginStart="14dp"
+            android:layout_marginEnd="14dp"
+            android:layout_marginTop="10dp"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:paddingTop="11dp"
+            android:paddingBottom="11dp"
+            android:visibility="gone"
+            android:background="@drawable/bg_glass_2"
+            android:elevation="2dp">
+
+            <ProgressBar
+                android:id="@+id/statusProgress"
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:indeterminateTint="?attr/cNeon"/>
+
+            <TextView
+                android:id="@+id/statusText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="10dp"
+                android:text=""
+                android:textColor="?attr/cText2"
+                android:textSize="11.5sp"/>
+        </LinearLayout>
+
+        <!-- ==================== المحتوى ==================== -->
+        <FrameLayout
+            android:id="@+id/content"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+
+        <!-- ============ اقتراحات سريعة (ثابتة تحت الشاشة) ============ -->
+        <LinearLayout
+            android:id="@+id/quickBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:background="@drawable/bg_quickbar"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:paddingTop="9dp"
+            android:paddingBottom="3dp">
+
+            <HorizontalScrollView
+                android:id="@+id/quickScroll"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:id="@+id/quickRow"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"/>
+            </HorizontalScrollView>
+        </LinearLayout>
+
+        <!-- ==================== صندوق الكتابة ==================== -->
+        <LinearLayout
+            android:id="@+id/composer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:background="@drawable/bg_composer"
+            android:elevation="14dp"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp">
+
+            <!-- المرفقات: شريط قابل للطي حتى مع أعداد ضخمة -->
+            <HorizontalScrollView
+                android:id="@+id/attachScroll"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:scrollbars="none"
+                android:layout_marginBottom="8dp">
+
+                <LinearLayout
+                    android:id="@+id/attachRow"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"/>
+            </HorizontalScrollView>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="bottom">
+
+                <!-- زر الإرفاق: نفس مقاس باقي الأزرار (46dp) ومحاذي للأسفل -->
+                <ImageButton
+                    android:id="@+id/btnAttach"
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:background="@drawable/bg_btn_attach"
+                    android:padding="12dp"
+                    android:src="@drawable/ic_attach"
+                    android:contentDescription="إرفاق ملف أو صورة"
+                    android:tint="?attr/cText2"
+                    android:elevation="2dp"/>
+
+                <!-- حقل الكتابة: حشو وخط متسقين مع فقاعات الرسائل -->
+                <EditText
+                    android:id="@+id/input"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_input"
+                    android:hint="اكتب طلبك…"
+                    android:textColorHint="?attr/cMuted2"
+                    android:textColor="?attr/cText"
+                    android:textSize="14.5sp"
+                    android:letterSpacing="0.005"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:paddingTop="12dp"
+                    android:paddingBottom="12dp"
+                    android:includeFontPadding="false"
+                    android:gravity="center_vertical|start"
+                    android:maxLines="7"
+                    android:minLines="1"
+                    android:inputType="textMultiLine|textCapSentences"
+                    android:textIsSelectable="true"/>
+
+                <!-- المايك: 46dp زي الإرفاق -->
+                <ImageButton
+                    android:id="@+id/btnMic"
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_btn_attach"
+                    android:padding="12dp"
+                    android:src="@drawable/ic_mic"
+                    android:contentDescription="إدخال صوتي"
+                    android:tint="?attr/cText2"
+                    android:elevation="2dp"/>
+
+                <!-- الإرسال: 46dp — نفس المقاس بالظبط، مميز باللون بس -->
+                <ImageButton
+                    android:id="@+id/btnSend"
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:background="@drawable/bg_btn_send"
+                    android:padding="11dp"
+                    android:src="@drawable/ic_send"
+                    android:contentDescription="إرسال"
+                    android:tint="?attr/cOnBrand"
+                    android:elevation="6dp"
+                    android:stateListAnimator="@animator/btn_press"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ==================== شريط التبويبات السفلي ==================== -->
+        <LinearLayout
+            android:id="@+id/tabBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/bg_tabbar"
+            android:elevation="12dp"
+            android:minHeight="52dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="5dp">
+
+            <LinearLayout
+                android:id="@+id/tabHome"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="?android:attr/selectableItemBackground"
+                android:paddingTop="2dp">
+
+                <ImageView
+                    android:id="@+id/tiHome"
+                    android:layout_width="21dp"
+                    android:layout_height="21dp"
+                    android:src="@drawable/ic_chat"
+                    android:tint="@color/brand"
+                    android:contentDescription="المحادثات"/>
+
+                <TextView
+                    android:id="@+id/txtHome"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="المحادثات"
+                    android:textColor="@color/brand"
+                    android:textSize="9.5sp"
+                    android:textStyle="bold"/>
+
+                <View
+                    android:id="@+id/dotHome"
+                    android:layout_width="14dp"
+                    android:layout_height="2.5dp"
+                    android:layout_marginTop="3dp"
+                    android:background="@drawable/bg_pill_brand"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/tabFiles"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="?android:attr/selectableItemBackground"
+                android:paddingTop="2dp">
+
+                <ImageView
+                    android:id="@+id/tiFiles"
+                    android:layout_width="21dp"
+                    android:layout_height="21dp"
+                    android:src="@drawable/ic_files"
+                    android:tint="?attr/cMuted2"
+                    android:contentDescription="الملفات"/>
+
+                <TextView
+                    android:id="@+id/txtFiles"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="الملفات"
+                    android:textColor="?attr/cMuted2"
+                    android:textSize="9.5sp"/>
+
+                <View
+                    android:id="@+id/dotFiles"
+                    android:layout_width="14dp"
+                    android:layout_height="2.5dp"
+                    android:layout_marginTop="3dp"
+                    android:background="@drawable/bg_pill_brand"
+                    android:visibility="gone"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/tabSettings"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="?android:attr/selectableItemBackground"
+                android:paddingTop="2dp">
+
+                <ImageView
+                    android:id="@+id/tiSettings"
+                    android:layout_width="21dp"
+                    android:layout_height="21dp"
+                    android:src="@drawable/ic_settings"
+                    android:tint="?attr/cMuted2"
+                    android:contentDescription="الإعدادات"/>
+
+                <TextView
+                    android:id="@+id/txtSettings"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="الإعدادات"
+                    android:textColor="?attr/cMuted2"
+                    android:textSize="9.5sp"/>
+
+                <View
+                    android:id="@+id/dotSettings"
+                    android:layout_width="14dp"
+                    android:layout_height="2.5dp"
+                    android:layout_marginTop="3dp"
+                    android:background="@drawable/bg_pill_brand"
+                    android:visibility="gone"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

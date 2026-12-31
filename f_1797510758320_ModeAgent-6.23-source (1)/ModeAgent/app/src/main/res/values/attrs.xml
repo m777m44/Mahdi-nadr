@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============ نظام الزجاج والنيون (Glass / Neon) ============
+         كل الألوان بتتبدّل مع الثيم عن طريق ?attr/ في ملفات الـ drawable -->
+
+    <!-- الخلفيات والأسطح -->
+    <attr name="cBg" format="color"/>
+    <attr name="cBg2" format="color"/>
+    <attr name="cBgDeep" format="color"/>
+    <attr name="cSurface" format="color"/>
+    <attr name="cSurface2" format="color"/>
+    <attr name="cSurface3" format="color"/>
+    <attr name="cLine" format="color"/>
+    <attr name="cLine2" format="color"/>
+
+    <!-- طبقات الزجاج -->
+    <attr name="cGlass" format="color"/>
+    <attr name="cGlass2" format="color"/>
+    <attr name="cGlassLine" format="color"/>
+    <attr name="cGlassLine2" format="color"/>
+
+    <!-- النيون -->
+    <attr name="cNeon" format="color"/>
+    <attr name="cNeon2" format="color"/>
+    <attr name="cNeonSoft" format="color"/>
+    <attr name="cNeonGlow" format="color"/>
+    <attr name="cNeonDim" format="color"/>
+    <attr name="cNeonHi" format="color"/>
+    <attr name="cNeonTint" format="color"/>
+    <attr name="cNeonTint2" format="color"/>
+
+    <!-- النص والعلامة -->
+    <attr name="cText" format="color"/>
+    <attr name="cText2" format="color"/>
+    <attr name="cMuted" format="color"/>
+    <attr name="cMuted2" format="color"/>
+    <attr name="cLike" format="color"/>
+    <attr name="cBrand" format="color"/>
+    <attr name="cOnBrand" format="color"/>
+    <!-- ===== ألوان دلالية (نجاح / تحذير / خطر) =====
+         بتتبدّل مع كل ثيم عشان كل الألوان في التطبيق تبقى متناسقة. -->
+    <attr name="cSuccess" format="color"/>
+    <attr name="cWarn" format="color"/>
+    <attr name="cDanger" format="color"/>
+    <attr name="cOnDanger" format="color"/>
+    <attr name="cErrorText" format="color"/>
+</resources>

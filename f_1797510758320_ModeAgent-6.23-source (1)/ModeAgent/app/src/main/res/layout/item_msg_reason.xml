@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- كارت «تفكير الوكيل» — مطوي افتراضيًا، وبيلفّ النص كامل لما تفتحه -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="right">
+
+    <LinearLayout
+        android:id="@+id/reasonCard"
+        android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_reason_card"
+    android:elevation="1dp"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp"
+    android:paddingTop="9dp"
+    android:paddingBottom="10dp"
+>
+
+    <!-- الهيدر -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:background="@drawable/bg_reason_icon"
+            android:gravity="center"
+            android:text="🧠"
+            android:textSize="11sp"
+            android:includeFontPadding="false"/>
+
+        <TextView
+            android:id="@+id/reasonTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="تفكير الوكيل"
+            android:textColor="@color/violet"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.04"/>
+
+        <TextView
+            android:id="@+id/reasonLive"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="● يفكّر…"
+            android:textColor="@color/violet"
+            android:textSize="9.5sp"
+            android:visibility="gone"/>
+
+        <TextView
+            android:id="@+id/reasonToggle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"
+            android:paddingStart="3dp"
+            android:paddingEnd="3dp"
+            android:text="عرض الكل ▾"
+            android:textColor="@color/violet"
+            android:textSize="9.5sp"
+            android:textStyle="bold"
+            android:visibility="gone"/>
+    </LinearLayout>
+
+    <!-- النص -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp">
+
+        <TextView
+            android:id="@+id/msgText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="?attr/cMuted"
+            android:textSize="11.5sp"
+            android:lineSpacingExtra="3.5dp"
+            android:maxLines="3"
+            android:ellipsize="end"/>
+
+        <View
+            android:id="@+id/reasonFade"
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:layout_gravity="bottom"
+            android:background="@drawable/bg_reason_fade"/>
+    </FrameLayout>
+</LinearLayout>
+
+</LinearLayout>

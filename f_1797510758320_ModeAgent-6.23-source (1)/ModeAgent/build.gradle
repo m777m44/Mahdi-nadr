@@ -1,0 +1,4 @@
+// Mode Agent — build file للمشروع (Android Studio)
+plugins {
+    id 'com.android.application' version '8.5.2' apply false
+}

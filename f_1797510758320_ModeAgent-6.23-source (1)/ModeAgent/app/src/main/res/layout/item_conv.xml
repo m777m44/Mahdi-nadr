@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  كارت المحادثة — لوح زجاجي
+  ملاحظة مهمة: زر الحذف focusable=false عشان مايبلعش اللمسة من صف الـ ListView.
+  كل العناصر غير القابلة للنقر descendantFocusability=blocksDescendants على الجذر.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="@drawable/bg_card"
+    android:elevation="2dp"
+    android:paddingStart="12dp"
+    android:paddingEnd="7dp"
+    android:paddingTop="12dp"
+    android:paddingBottom="12dp"
+    android:gravity="center_vertical"
+    android:descendantFocusability="blocksDescendants"
+    android:minHeight="80dp">
+
+    <!-- شريط التمييز: بيظهر بس في المحادثات المثبّتة -->
+    <View
+        android:id="@+id/cvAccent"
+        android:layout_width="3dp"
+        android:layout_height="match_parent"
+        android:layout_marginEnd="10dp"
+        android:background="?attr/cNeon"
+        android:visibility="gone"/>
+
+    <TextView
+        android:id="@+id/cvAvatar"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_avatar"
+        android:gravity="center"
+        android:text="💬"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:includeFontPadding="false"/>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="12dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/cvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="?attr/cText"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.005"
+            android:maxLines="1"
+            android:ellipsize="end"/>
+
+        <TextView
+            android:id="@+id/cvSnippet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:textColor="?attr/cMuted"
+            android:textSize="12sp"
+            android:lineSpacingExtra="1.5dp"
+            android:maxLines="2"
+            android:ellipsize="end"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="7dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/cvTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_pill"
+                android:paddingStart="9dp"
+                android:paddingEnd="9dp"
+                android:paddingTop="3dp"
+                android:paddingBottom="3dp"
+                android:textColor="?attr/cMuted2"
+                android:textSize="9.5sp"/>
+
+            <TextView
+                android:id="@+id/cvCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:background="@drawable/bg_pill"
+                android:paddingStart="9dp"
+                android:paddingEnd="9dp"
+                android:paddingTop="3dp"
+                android:paddingBottom="3dp"
+                android:textColor="?attr/cMuted2"
+                android:textSize="9.5sp"
+                android:visibility="gone"/>
+
+            <TextView
+                android:id="@+id/cvFiles"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:background="@drawable/bg_pill"
+                android:paddingStart="9dp"
+                android:paddingEnd="9dp"
+                android:paddingTop="3dp"
+                android:paddingBottom="3dp"
+                android:textColor="?attr/cMuted2"
+                android:textSize="9.5sp"
+                android:visibility="gone"/>
+
+            <TextView
+                android:id="@+id/cvPin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:background="@drawable/bg_pill_brand"
+                android:paddingStart="9dp"
+                android:paddingEnd="9dp"
+                android:paddingTop="3dp"
+                android:paddingBottom="3dp"
+                android:text="📌 مثبتة"
+                android:textColor="?attr/cNeon"
+                android:textSize="9.5sp"
+                android:visibility="gone"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- زر «⋯»: قائمة كل الإجراءات -->
+    <TextView
+        android:id="@+id/cvMore"
+        android:layout_width="38dp"
+        android:layout_height="38dp"
+        android:layout_marginStart="4dp"
+        android:background="@drawable/bg_circle"
+        android:gravity="center"
+        android:text="⋯"
+        android:textColor="?attr/cMuted2"
+        android:textSize="19sp"
+        android:includeFontPadding="false"
+        android:focusable="false"
+        android:clickable="true"
+        android:contentDescription="خيارات المحادثة"/>
+
+    <!-- زر الحذف: focusable=false + clickable=true عشان يشتغل من غير ما يسرق كليك الصف -->
+    <ImageButton
+        android:id="@+id/cvDelete"
+        android:layout_width="38dp"
+        android:layout_height="38dp"
+        android:layout_marginStart="4dp"
+        android:background="@drawable/bg_circle"
+        android:padding="10dp"
+        android:src="@drawable/ic_delete"
+        android:tint="?attr/cMuted2"
+        android:focusable="false"
+        android:clickable="true"
+        android:contentDescription="حذف"/>
+</LinearLayout>

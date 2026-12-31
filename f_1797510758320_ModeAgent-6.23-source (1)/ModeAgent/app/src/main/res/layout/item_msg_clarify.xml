@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- بطاقة استفتاء الوكيل — أسئلة باختيارات قابلة للضغط -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="right">
+
+    <LinearLayout
+        android:id="@+id/clarifyCard"
+        android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_clarify_card"
+    android:elevation="2dp"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="9dp"
+        android:paddingBottom="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="4dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="؟"
+            android:textColor="?attr/cNeon"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginEnd="7dp"/>
+
+        <TextView
+            android:id="@+id/clarifyTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="الوكيل عايز يتأكد من حاجة"
+            android:textColor="?attr/cText"
+            android:textSize="12sp"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/clarifyHint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="اختار الإجابة المناسبة وهيكمّل الشغل"
+        android:textColor="?attr/cMuted2"
+        android:textSize="11.5sp"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- الأسئلة بتتحقن هنا برمجياً -->
+    <LinearLayout
+        android:id="@+id/clarifyQuestions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"/>
+
+    <TextView
+        android:id="@+id/clarifyStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="?attr/cMuted2"
+        android:textSize="11.5sp"
+        android:layout_marginTop="6dp"
+        android:visibility="gone"/>
+</LinearLayout>
+
+</LinearLayout>

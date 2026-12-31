@@ -1,0 +1,52 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.apklive.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.apklive.app"
+        minSdk 24
+        targetSdk 34
+        versionCode 161
+        versionName "6.23"
+        resConfigs "ar", "en", "fr", "es", "de", "tr", "ru", "hi", "ur", "id"
+    }
+
+
+    buildTypes {
+        debug {
+            applicationIdSuffix ""
+            minifyEnabled false
+        }
+        release {
+            minifyEnabled false
+            shrinkResources false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    packagingOptions {
+        resources.excludes += ['META-INF/*']
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
+
+dependencies {
+    // المشروع بيستخدم Android SDK فقط — مفيش مكتبات خارجية
+}

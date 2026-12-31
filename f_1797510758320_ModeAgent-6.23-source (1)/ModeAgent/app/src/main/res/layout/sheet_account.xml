@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  نافذة «حساب جديد» — مرتّبة في قسمين:
+  ① إيميل (اسم + إيميل + باسورد + تأكيد)   ② حساب جوجل (اختيار من الجهاز)
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- ============ المبدّل (إيميل / جوجل) ============ -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/accSegEmail"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/bg_chip"
+            android:gravity="center"
+            android:text="✉️  إيميل"
+            android:textColor="?attr/cText2"
+            android:textSize="12.5sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/accSegGoogle"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:background="@drawable/bg_chip"
+            android:gravity="center"
+            android:text="🔵  حساب جوجل"
+            android:textColor="?attr/cText2"
+            android:textSize="12.5sp"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+    <!-- ============ (أ) الإيميل ============ -->
+    <LinearLayout
+        android:id="@+id/accEmailBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/accName"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_input_field"
+            android:hint="اسمك (اختياري)"
+            android:textColorHint="?attr/cMuted2"
+            android:textColor="?attr/cText"
+            android:textSize="14sp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:inputType="textPersonName"
+            android:maxLines="1"
+            android:imeOptions="actionNext"/>
+
+        <EditText
+            android:id="@+id/accEmail"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="9dp"
+            android:background="@drawable/bg_input_field"
+            android:hint="الإيميل (مثال name@gmail.com)"
+            android:textColorHint="?attr/cMuted2"
+            android:textColor="?attr/cText"
+            android:textSize="14sp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:inputType="textEmailAddress"
+            android:maxLines="1"
+            android:imeOptions="actionNext"/>
+
+        <EditText
+            android:id="@+id/accPass"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="9dp"
+            android:background="@drawable/bg_input_field"
+            android:hint="الباسورد (4 حروف على الأقل)"
+            android:textColorHint="?attr/cMuted2"
+            android:textColor="?attr/cText"
+            android:textSize="14sp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:inputType="textPassword"
+            android:maxLines="1"
+            android:imeOptions="actionNext"/>
+
+        <EditText
+            android:id="@+id/accPass2"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="9dp"
+            android:background="@drawable/bg_input_field"
+            android:hint="اكتب الباسورد تاني"
+            android:textColorHint="?attr/cMuted2"
+            android:textColor="?attr/cText"
+            android:textSize="14sp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:inputType="textPassword"
+            android:maxLines="1"
+            android:imeOptions="actionDone"/>
+    </LinearLayout>
+
+    <!-- ============ (ب) حساب جوجل ============ -->
+    <LinearLayout
+        android:id="@+id/accGoogleBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔵  اختار حساب جوجل من جهازك"
+            android:textColor="?attr/cText2"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:paddingBottom="8dp"/>
+
+        <LinearLayout
+            android:id="@+id/accGoogleList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+        <TextView
+            android:id="@+id/accGoogleNote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="بناخد الإيميل بس — من غير أي كلمة سر أو صلاحية."
+            android:textColor="?attr/cMuted"
+            android:textSize="11sp"
+            android:lineSpacingExtra="2dp"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"/>
+
+        <EditText
+            android:id="@+id/accGooglePass"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="9dp"
+            android:background="@drawable/bg_input_field"
+            android:hint="الباسورد (هيتولد لوحده)"
+            android:textColorHint="?attr/cMuted2"
+            android:textColor="?attr/cText"
+            android:textSize="14sp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:inputType="textPassword"
+            android:maxLines="1"
+            android:imeOptions="actionDone"/>
+    </LinearLayout>
+
+    <!-- ============ رسالة الخطأ ============ -->
+    <TextView
+        android:id="@+id/accError"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_error_box"
+        android:padding="11dp"
+        android:textColor="?attr/cErrorText"
+        android:textSize="11.5sp"
+        android:lineSpacingExtra="2dp"
+        android:visibility="gone"/>
+</LinearLayout>

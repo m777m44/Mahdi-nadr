@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mode Agent</string>
+    <string name="tool_installer">مثبّت التطبيقات</string>
+    <string name="tool_editor">محرّر النص</string>
+    <string name="tool_pdf">عارض PDF</string>
+    <string name="tool_image">معاينة الصورة</string>
+    <string name="queued_badge">⏳ في الطابور</string>
+</resources>

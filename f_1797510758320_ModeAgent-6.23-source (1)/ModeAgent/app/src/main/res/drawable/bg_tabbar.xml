@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  شريط التبويب السفلي: زجاج بحواف دائرية من فوق + خط نيون رفيع.
+  الحواف العلوية دائرية والباقي مستقيم عشان يلزق بآخر الشاشة من غير فجوة.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:type="linear" android:angle="270"
+                android:startColor="?attr/cGlass2" android:endColor="?attr/cBg2"/>
+            <corners android:topLeftRadius="20dp" android:topRightRadius="20dp"
+                android:bottomLeftRadius="0dp" android:bottomRightRadius="0dp"/>
+        </shape>
+    </item>
+    <item android:gravity="top" android:height="1dp">
+        <shape android:shape="rectangle">
+            <gradient android:type="linear" android:angle="0"
+                android:startColor="@android:color/transparent"
+                android:centerColor="?attr/cNeonSoft"
+                android:endColor="@android:color/transparent"/>
+        </shape>
+    </item>
+</layer-list>

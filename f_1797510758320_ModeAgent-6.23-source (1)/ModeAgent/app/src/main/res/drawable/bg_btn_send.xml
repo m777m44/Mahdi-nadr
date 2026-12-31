@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  زر الإرسال: تدرّج نيوني + هالة ناعمة + حالة ضغط واضحة.
+  أكبر من زر الملفات قليلًا عشان يبقى هو الإجراء الأساسي في الشريط.
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <layer-list>
+            <item>
+                <shape android:shape="oval">
+                    <solid android:color="?attr/cNeonHi"/>
+                </shape>
+            </item>
+            <item android:left="3dp" android:top="3dp" android:right="3dp" android:bottom="3dp">
+                <shape android:shape="oval">
+                    <gradient android:type="linear" android:angle="270"
+                        android:startColor="?attr/cNeon" android:endColor="?attr/cNeon2"/>
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item>
+                <shape android:shape="oval">
+                    <solid android:color="?attr/cNeonGlow"/>
+                </shape>
+            </item>
+            <item android:left="3dp" android:top="3dp" android:right="3dp" android:bottom="3dp">
+                <shape android:shape="oval">
+                    <gradient android:type="linear" android:angle="270"
+                        android:startColor="?attr/cNeon" android:endColor="?attr/cNeon2"/>
+                    <stroke android:width="1dp" android:color="?attr/cNeonHi"/>
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

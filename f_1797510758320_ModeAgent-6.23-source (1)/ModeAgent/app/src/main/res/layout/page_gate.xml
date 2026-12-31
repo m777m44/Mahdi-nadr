@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  شاشة الدخول — مرتبة من فوق لتحت:
+  هوية التطبيق · التنبيه بالخطأ · بطاقة الدخول · إجراءات الاستعادة · تفاصيل الحساب
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingStart="22dp"
+        android:paddingEnd="22dp"
+        android:paddingTop="30dp"
+        android:paddingBottom="28dp">
+
+        <!-- ============ هوية التطبيق ============ -->
+        <!-- شعار التطبيق الحقيقي -->
+        <ImageView
+            android:layout_width="104dp"
+            android:layout_height="104dp"
+            android:src="@mipmap/ic_launcher"
+            android:contentDescription="Mode Agent"
+            android:scaleType="fitCenter"
+            android:elevation="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Mode Agent"
+            android:textColor="?attr/cText"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.01"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="7dp"
+            android:gravity="center"
+            android:text="وكيلك الذكي — يبني ويحلّل ويحفظ كل شغلك"
+            android:textColor="?attr/cMuted2"
+            android:textSize="12.5sp"/>
+
+        <!-- ============ التنبيه بالخطأ ============ -->
+        <TextView
+            android:id="@+id/gateError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_error_box"
+            android:padding="13dp"
+            android:textColor="?attr/cErrorText"
+            android:textSize="12sp"
+            android:lineSpacingExtra="2dp"
+            android:gravity="center"
+            android:visibility="gone"/>
+
+        <!-- ============ بطاقة الدخول ============ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="20dp"
+            android:padding="16dp"
+            android:background="@drawable/bg_glass"
+            android:elevation="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:text="🔑  الباسورد"
+                android:textColor="?attr/cText2"
+                android:textSize="12sp"
+                android:textStyle="bold"/>
+
+            <EditText
+                android:id="@+id/gatePass"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="9dp"
+                android:background="@drawable/bg_input_field"
+                android:hint="اكتب الباسورد (4 حروف على الأقل)"
+                android:textColorHint="?attr/cMuted2"
+                android:textColor="?attr/cText"
+                android:textSize="16sp"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:inputType="textPassword"
+                android:imeOptions="actionGo"
+                android:maxLines="1"/>
+
+            <TextView
+                android:id="@+id/btnGateLogin"
+                style="@style/BtnPrimary"
+                android:layout_width="match_parent"
+                android:layout_marginTop="12dp"
+                android:text="دخول بالباسورد"/>
+        </LinearLayout>
+
+        <!-- ============ فاصل ============ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:background="?attr/cLine"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="12dp"
+                android:text="أو"
+                android:textColor="?attr/cMuted2"
+                android:textSize="12sp"/>
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:background="?attr/cLine"/>
+        </LinearLayout>
+
+        <!-- ============ إنشاء حساب جديد ============ -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginStart="4dp"
+            android:text="✨  حساب جديد"
+            android:textColor="?attr/cText2"
+            android:textSize="12sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/btnGateNew"
+            style="@style/BtnPrimary"
+            android:layout_width="match_parent"
+            android:layout_marginTop="9dp"
+            android:textSize="13.5sp"
+            android:text="إنشاء حساب بالإيميل أو بحساب جوجل"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginStart="4dp"
+            android:text="🔑  عندك حساب بالفعل؟"
+            android:textColor="?attr/cText2"
+            android:textSize="12sp"
+            android:textStyle="bold"/>
+
+        <!-- ============ إجراءات الاستعادة ============ -->
+        <TextView
+            android:id="@+id/btnGateDevice"
+            style="@style/BtnGhost"
+            android:layout_width="match_parent"
+            android:layout_marginTop="18dp"
+            android:textSize="13.5sp"
+            android:text="📱  استعادة تلقائية من الجهاز"/>
+
+        <TextView
+            android:id="@+id/btnGateEmail"
+            style="@style/BtnGhost"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="8dp"
+            android:textColor="?attr/cNeon"
+            android:textSize="12.5sp"
+            android:text="✉️  استعادة بالباسورد (الإيميل)"/>
+
+        <!-- ============ تفاصيل الحساب ============ -->
+        <TextView
+            android:id="@+id/gateFooter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:gravity="center"
+            android:lineSpacingExtra="5dp"
+            android:text="باسورد جديد؟ هيتعمل حساب جديد تلقائيًا.\nنفس الباسورد على أي جهاز بيرجّع نفس الحساب وكل محادثاتك."
+            android:textColor="?attr/cMuted2"
+            android:textSize="11sp"/>
+
+        <TextView
+            android:id="@+id/btnGateServer"
+            style="@style/BtnLink"
+            android:layout_width="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="تغيير السيرفر"/>
+    </LinearLayout>
+</ScrollView>

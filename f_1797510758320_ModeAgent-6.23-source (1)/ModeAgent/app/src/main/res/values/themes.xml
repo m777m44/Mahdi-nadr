@@ -1,0 +1,1410 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ==================== MIDNIGHT (افتراضي) ==================== -->
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg2</item>
+        <item name="android:navigationBarColor">@color/bg2</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColorPrimary">@color/text</item>
+        <item name="android:textColorSecondary">@color/text2</item>
+        <item name="android:textColorHint">@color/muted2</item>
+        <item name="android:colorAccent">@color/mid_n</item>
+        <item name="android:colorControlActivated">@color/mid_n</item>
+        <item name="android:colorControlHighlight">#262FD9A0</item>
+        <item name="android:alertDialogTheme">@style/AppDialog</item>
+        <item name="cBg">@color/bg</item>
+        <item name="cBg2">@color/bg2</item>
+        <item name="cBgDeep">@color/mid_deep</item>
+        <item name="cSurface">@color/surface</item>
+        <item name="cSurface2">@color/surface2</item>
+        <item name="cSurface3">@color/surface3</item>
+        <item name="cLine">@color/line</item>
+        <item name="cLine2">@color/line2</item>
+        <item name="cGlass">@color/mid_g</item>
+        <item name="cGlass2">@color/mid_g2</item>
+        <item name="cGlassLine">@color/mid_gl</item>
+        <item name="cGlassLine2">@color/mid_gl2</item>
+        <item name="cNeon">@color/mid_n</item>
+        <item name="cNeon2">@color/mid_n2</item>
+        <item name="cNeonSoft">@color/mid_ns</item>
+        <item name="cNeonGlow">@color/mid_ng</item>
+        <item name="cNeonDim">@color/mid_nd</item>
+        <item name="cNeonHi">@color/mid_nh</item>
+        <item name="cNeonTint">@color/mid_nt</item>
+        <item name="cNeonTint2">@color/mid_nt2</item>
+        <item name="cText">@color/text</item>
+        <item name="cText2">@color/text2</item>
+        <item name="cMuted">@color/muted</item>
+        <item name="cMuted2">@color/muted2</item>
+        <item name="cBrand">@color/mid_n</item>
+        <item name="cLike">@color/like</item>
+        <item name="cOnBrand">@color/onBrand</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+
+    <style name="AppDialog" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">@color/mid_n</item>
+        <item name="android:textColorPrimary">@color/text</item>
+        <item name="android:textColorSecondary">@color/text2</item>
+        <item name="android:windowBackground">@drawable/bg_dialog</item>
+        <item name="android:backgroundDimAmount">0.72</item>
+        <item name="cBg">@color/bg</item>
+        <item name="cBg2">@color/bg2</item>
+        <item name="cBgDeep">@color/mid_deep</item>
+        <item name="cSurface">@color/surface</item>
+        <item name="cSurface2">@color/surface2</item>
+        <item name="cSurface3">@color/surface3</item>
+        <item name="cLine">@color/line</item>
+        <item name="cLine2">@color/line2</item>
+        <item name="cGlass">@color/mid_g</item>
+        <item name="cGlass2">@color/mid_g2</item>
+        <item name="cGlassLine">@color/mid_gl</item>
+        <item name="cGlassLine2">@color/mid_gl2</item>
+        <item name="cNeon">@color/mid_n</item>
+        <item name="cNeon2">@color/mid_n2</item>
+        <item name="cNeonSoft">@color/mid_ns</item>
+        <item name="cNeonGlow">@color/mid_ng</item>
+        <item name="cNeonDim">@color/mid_nd</item>
+        <item name="cNeonHi">@color/mid_nh</item>
+        <item name="cNeonTint">@color/mid_nt</item>
+        <item name="cNeonTint2">@color/mid_nt2</item>
+        <item name="cText">@color/text</item>
+        <item name="cText2">@color/text2</item>
+        <item name="cMuted">@color/muted</item>
+        <item name="cMuted2">@color/muted2</item>
+        <item name="cBrand">@color/mid_n</item>
+        <item name="cOnBrand">@color/onBrand</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+
+    <!-- ==================== LIGHT ==================== -->
+    <style name="AppTheme_Light" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/light_bg</item>
+        <item name="android:colorBackground">@color/light_bg</item>
+        <item name="android:statusBarColor">@color/light_bg2</item>
+        <item name="android:navigationBarColor">@color/light_bg2</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:textColorPrimary">@color/light_text</item>
+        <item name="android:textColorSecondary">@color/light_text2</item>
+        <item name="android:textColorHint">@color/light_muted</item>
+        <item name="android:colorAccent">@color/light_n</item>
+        <item name="android:colorControlActivated">@color/light_n</item>
+        <item name="android:colorControlHighlight">#220891B2</item>
+        <item name="android:alertDialogTheme">@style/AppDialog_Light</item>
+        <item name="cBg">@color/light_bg</item>
+        <item name="cBg2">@color/light_bg2</item>
+        <item name="cBgDeep">@color/light_deep</item>
+        <item name="cSurface">@color/light_surface</item>
+        <item name="cSurface2">@color/light_surface2</item>
+        <item name="cSurface3">@color/light_surface3</item>
+        <item name="cLine">@color/light_line</item>
+        <item name="cLine2">@color/light_line2</item>
+        <item name="cGlass">@color/light_g</item>
+        <item name="cGlass2">@color/light_g2</item>
+        <item name="cGlassLine">@color/light_gl</item>
+        <item name="cGlassLine2">@color/light_gl2</item>
+        <item name="cNeon">@color/light_n</item>
+        <item name="cNeon2">@color/light_n2</item>
+        <item name="cNeonSoft">@color/light_ns</item>
+        <item name="cNeonGlow">@color/light_ng</item>
+        <item name="cNeonDim">@color/light_nd</item>
+        <item name="cNeonHi">@color/light_nh</item>
+        <item name="cNeonTint">@color/light_nt</item>
+        <item name="cNeonTint2">@color/light_nt2</item>
+        <item name="cText">@color/light_text</item>
+        <item name="cText2">@color/light_text2</item>
+        <item name="cMuted">@color/light_text2</item>
+        <item name="cMuted2">@color/light_muted</item>
+        <item name="cBrand">@color/light_n</item>
+        <item name="cLike">@color/like</item>
+        <item name="cOnBrand">@color/onBrandLight</item>
+        <item name="cSuccess">@color/success_light</item>
+        <item name="cWarn">@color/warn_light</item>
+        <item name="cDanger">@color/danger_light</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_light</item>
+    </style>
+
+    <style name="AppDialog_Light" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">@color/light_n</item>
+        <item name="android:textColorPrimary">@color/light_text</item>
+        <item name="android:textColorSecondary">@color/light_text2</item>
+        <item name="android:windowBackground">@drawable/bg_dialog</item>
+        <item name="android:backgroundDimAmount">0.45</item>
+        <item name="cBg">@color/light_bg</item>
+        <item name="cBg2">@color/light_bg2</item>
+        <item name="cBgDeep">@color/light_deep</item>
+        <item name="cSurface">@color/light_surface</item>
+        <item name="cSurface2">@color/light_surface2</item>
+        <item name="cSurface3">@color/light_surface3</item>
+        <item name="cLine">@color/light_line</item>
+        <item name="cLine2">@color/light_line2</item>
+        <item name="cGlass">@color/light_g</item>
+        <item name="cGlass2">@color/light_g2</item>
+        <item name="cGlassLine">@color/light_gl</item>
+        <item name="cGlassLine2">@color/light_gl2</item>
+        <item name="cNeon">@color/light_n</item>
+        <item name="cNeon2">@color/light_n2</item>
+        <item name="cNeonSoft">@color/light_ns</item>
+        <item name="cNeonGlow">@color/light_ng</item>
+        <item name="cNeonDim">@color/light_nd</item>
+        <item name="cNeonHi">@color/light_nh</item>
+        <item name="cNeonTint">@color/light_nt</item>
+        <item name="cNeonTint2">@color/light_nt2</item>
+        <item name="cText">@color/light_text</item>
+        <item name="cText2">@color/light_text2</item>
+        <item name="cMuted">@color/light_text2</item>
+        <item name="cMuted2">@color/light_muted</item>
+        <item name="cBrand">@color/light_n</item>
+        <item name="cOnBrand">@color/onBrandLight</item>
+        <item name="cSuccess">@color/success_light</item>
+        <item name="cWarn">@color/warn_light</item>
+        <item name="cDanger">@color/danger_light</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_light</item>
+    </style>
+
+    <!-- ==================== OCEAN ==================== -->
+    <style name="AppTheme_Ocean" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ocean_bg</item>
+        <item name="android:colorBackground">@color/ocean_bg</item>
+        <item name="android:statusBarColor">@color/ocean_bg2</item>
+        <item name="android:navigationBarColor">@color/ocean_bg2</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColorPrimary">@color/ocean_text</item>
+        <item name="android:textColorSecondary">@color/ocean_text2</item>
+        <item name="android:textColorHint">@color/ocean_muted2</item>
+        <item name="android:colorAccent">@color/ocean_n</item>
+        <item name="android:colorControlActivated">@color/ocean_n</item>
+        <item name="android:colorControlHighlight">#2622D3EE</item>
+        <item name="android:alertDialogTheme">@style/AppDialog_Ocean</item>
+        <item name="cBg">@color/ocean_bg</item>
+        <item name="cBg2">@color/ocean_bg2</item>
+        <item name="cBgDeep">@color/ocean_deep</item>
+        <item name="cSurface">@color/ocean_surface</item>
+        <item name="cSurface2">@color/ocean_surface2</item>
+        <item name="cSurface3">@color/ocean_surface3</item>
+        <item name="cLine">@color/ocean_line</item>
+        <item name="cLine2">@color/ocean_line2</item>
+        <item name="cGlass">@color/ocean_g</item>
+        <item name="cGlass2">@color/ocean_g2</item>
+        <item name="cGlassLine">@color/ocean_gl</item>
+        <item name="cGlassLine2">@color/ocean_gl2</item>
+        <item name="cNeon">@color/ocean_n</item>
+        <item name="cNeon2">@color/ocean_n2</item>
+        <item name="cNeonSoft">@color/ocean_ns</item>
+        <item name="cNeonGlow">@color/ocean_ng</item>
+        <item name="cNeonDim">@color/ocean_nd</item>
+        <item name="cNeonHi">@color/ocean_nh</item>
+        <item name="cNeonTint">@color/ocean_nt</item>
+        <item name="cNeonTint2">@color/ocean_nt2</item>
+        <item name="cText">@color/ocean_text</item>
+        <item name="cText2">@color/ocean_text2</item>
+        <item name="cMuted">@color/ocean_muted</item>
+        <item name="cMuted2">@color/ocean_muted2</item>
+        <item name="cBrand">@color/ocean_n</item>
+        <item name="cLike">@color/like</item>
+        <item name="cOnBrand">@color/ocean_onBrand</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+
+    <style name="AppDialog_Ocean" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">@color/ocean_n</item>
+        <item name="android:textColorPrimary">@color/ocean_text</item>
+        <item name="android:windowBackground">@drawable/bg_dialog</item>
+        <item name="android:backgroundDimAmount">0.72</item>
+        <item name="cBg">@color/ocean_bg</item>
+        <item name="cBg2">@color/ocean_bg2</item>
+        <item name="cBgDeep">@color/ocean_deep</item>
+        <item name="cSurface">@color/ocean_surface</item>
+        <item name="cSurface2">@color/ocean_surface2</item>
+        <item name="cSurface3">@color/ocean_surface3</item>
+        <item name="cLine">@color/ocean_line</item>
+        <item name="cLine2">@color/ocean_line2</item>
+        <item name="cGlass">@color/ocean_g</item>
+        <item name="cGlass2">@color/ocean_g2</item>
+        <item name="cGlassLine">@color/ocean_gl</item>
+        <item name="cGlassLine2">@color/ocean_gl2</item>
+        <item name="cNeon">@color/ocean_n</item>
+        <item name="cNeon2">@color/ocean_n2</item>
+        <item name="cNeonSoft">@color/ocean_ns</item>
+        <item name="cNeonGlow">@color/ocean_ng</item>
+        <item name="cNeonDim">@color/ocean_nd</item>
+        <item name="cNeonHi">@color/ocean_nh</item>
+        <item name="cNeonTint">@color/ocean_nt</item>
+        <item name="cNeonTint2">@color/ocean_nt2</item>
+        <item name="cText">@color/ocean_text</item>
+        <item name="cText2">@color/ocean_text2</item>
+        <item name="cMuted">@color/ocean_muted</item>
+        <item name="cMuted2">@color/ocean_muted2</item>
+        <item name="cBrand">@color/ocean_n</item>
+        <item name="cOnBrand">@color/ocean_onBrand</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+
+    <!-- ==================== FOREST ==================== -->
+    <style name="AppTheme_Forest" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/forest_bg</item>
+        <item name="android:colorBackground">@color/forest_bg</item>
+        <item name="android:statusBarColor">@color/forest_bg2</item>
+        <item name="android:navigationBarColor">@color/forest_bg2</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColorPrimary">@color/forest_text</item>
+        <item name="android:textColorSecondary">@color/forest_text2</item>
+        <item name="android:textColorHint">@color/forest_muted2</item>
+        <item name="android:colorAccent">@color/forest_n</item>
+        <item name="android:colorControlActivated">@color/forest_n</item>
+        <item name="android:colorControlHighlight">#264ADE80</item>
+        <item name="android:alertDialogTheme">@style/AppDialog_Forest</item>
+        <item name="cBg">@color/forest_bg</item>
+        <item name="cBg2">@color/forest_bg2</item>
+        <item name="cBgDeep">@color/forest_deep</item>
+        <item name="cSurface">@color/forest_surface</item>
+        <item name="cSurface2">@color/forest_surface2</item>
+        <item name="cSurface3">@color/forest_surface3</item>
+        <item name="cLine">@color/forest_line</item>
+        <item name="cLine2">@color/forest_line2</item>
+        <item name="cGlass">@color/forest_g</item>
+        <item name="cGlass2">@color/forest_g2</item>
+        <item name="cGlassLine">@color/forest_gl</item>
+        <item name="cGlassLine2">@color/forest_gl2</item>
+        <item name="cNeon">@color/forest_n</item>
+        <item name="cNeon2">@color/forest_n2</item>
+        <item name="cNeonSoft">@color/forest_ns</item>
+        <item name="cNeonGlow">@color/forest_ng</item>
+        <item name="cNeonDim">@color/forest_nd</item>
+        <item name="cNeonHi">@color/forest_nh</item>
+        <item name="cNeonTint">@color/forest_nt</item>
+        <item name="cNeonTint2">@color/forest_nt2</item>
+        <item name="cText">@color/forest_text</item>
+        <item name="cText2">@color/forest_text2</item>
+        <item name="cMuted">@color/forest_muted</item>
+        <item name="cMuted2">@color/forest_muted2</item>
+        <item name="cBrand">@color/forest_n</item>
+        <item name="cLike">@color/like</item>
+        <item name="cOnBrand">@color/forest_onBrand</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+
+    <style name="AppDialog_Forest" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">@color/forest_n</item>
+        <item name="android:textColorPrimary">@color/forest_text</item>
+        <item name="android:windowBackground">@drawable/bg_dialog</item>
+        <item name="android:backgroundDimAmount">0.72</item>
+        <item name="cBg">@color/forest_bg</item>
+        <item name="cBg2">@color/forest_bg2</item>
+        <item name="cBgDeep">@color/forest_deep</item>
+        <item name="cSurface">@color/forest_surface</item>
+        <item name="cSurface2">@color/forest_surface2</item>
+        <item name="cSurface3">@color/forest_surface3</item>
+        <item name="cLine">@color/forest_line</item>
+        <item name="cLine2">@color/forest_line2</item>
+        <item name="cGlass">@color/forest_g</item>
+        <item name="cGlass2">@color/forest_g2</item>
+        <item name="cGlassLine">@color/forest_gl</item>
+        <item name="cGlassLine2">@color/forest_gl2</item>
+        <item name="cNeon">@color/forest_n</item>
+        <item name="cNeon2">@color/forest_n2</item>
+        <item name="cNeonSoft">@color/forest_ns</item>
+        <item name="cNeonGlow">@color/forest_ng</item>
+        <item name="cNeonDim">@color/forest_nd</item>
+        <item name="cNeonHi">@color/forest_nh</item>
+        <item name="cNeonTint">@color/forest_nt</item>
+        <item name="cNeonTint2">@color/forest_nt2</item>
+        <item name="cText">@color/forest_text</item>
+        <item name="cText2">@color/forest_text2</item>
+        <item name="cMuted">@color/forest_muted</item>
+        <item name="cMuted2">@color/forest_muted2</item>
+        <item name="cBrand">@color/forest_n</item>
+        <item name="cOnBrand">@color/forest_onBrand</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+
+    <!-- ==================== SUNSET ==================== -->
+    <style name="AppTheme_Sunset" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/sunset_bg</item>
+        <item name="android:colorBackground">@color/sunset_bg</item>
+        <item name="android:statusBarColor">@color/sunset_bg2</item>
+        <item name="android:navigationBarColor">@color/sunset_bg2</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColorPrimary">@color/sunset_text</item>
+        <item name="android:textColorSecondary">@color/sunset_text2</item>
+        <item name="android:textColorHint">@color/sunset_muted2</item>
+        <item name="android:colorAccent">@color/sunset_n</item>
+        <item name="android:colorControlActivated">@color/sunset_n</item>
+        <item name="android:colorControlHighlight">#26FB923C</item>
+        <item name="android:alertDialogTheme">@style/AppDialog_Sunset</item>
+        <item name="cBg">@color/sunset_bg</item>
+        <item name="cBg2">@color/sunset_bg2</item>
+        <item name="cBgDeep">@color/sunset_deep</item>
+        <item name="cSurface">@color/sunset_surface</item>
+        <item name="cSurface2">@color/sunset_surface2</item>
+        <item name="cSurface3">@color/sunset_surface3</item>
+        <item name="cLine">@color/sunset_line</item>
+        <item name="cLine2">@color/sunset_line2</item>
+        <item name="cGlass">@color/sunset_g</item>
+        <item name="cGlass2">@color/sunset_g2</item>
+        <item name="cGlassLine">@color/sunset_gl</item>
+        <item name="cGlassLine2">@color/sunset_gl2</item>
+        <item name="cNeon">@color/sunset_n</item>
+        <item name="cNeon2">@color/sunset_n2</item>
+        <item name="cNeonSoft">@color/sunset_ns</item>
+        <item name="cNeonGlow">@color/sunset_ng</item>
+        <item name="cNeonDim">@color/sunset_nd</item>
+        <item name="cNeonHi">@color/sunset_nh</item>
+        <item name="cNeonTint">@color/sunset_nt</item>
+        <item name="cNeonTint2">@color/sunset_nt2</item>
+        <item name="cText">@color/sunset_text</item>
+        <item name="cText2">@color/sunset_text2</item>
+        <item name="cMuted">@color/sunset_muted</item>
+        <item name="cMuted2">@color/sunset_muted2</item>
+        <item name="cBrand">@color/sunset_n</item>
+        <item name="cLike">@color/like</item>
+        <item name="cOnBrand">@color/sunset_onBrand</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+
+    <style name="AppDialog_Sunset" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">@color/sunset_n</item>
+        <item name="android:textColorPrimary">@color/sunset_text</item>
+        <item name="android:windowBackground">@drawable/bg_dialog</item>
+        <item name="android:backgroundDimAmount">0.72</item>
+        <item name="cBg">@color/sunset_bg</item>
+        <item name="cBg2">@color/sunset_bg2</item>
+        <item name="cBgDeep">@color/sunset_deep</item>
+        <item name="cSurface">@color/sunset_surface</item>
+        <item name="cSurface2">@color/sunset_surface2</item>
+        <item name="cSurface3">@color/sunset_surface3</item>
+        <item name="cLine">@color/sunset_line</item>
+        <item name="cLine2">@color/sunset_line2</item>
+        <item name="cGlass">@color/sunset_g</item>
+        <item name="cGlass2">@color/sunset_g2</item>
+        <item name="cGlassLine">@color/sunset_gl</item>
+        <item name="cGlassLine2">@color/sunset_gl2</item>
+        <item name="cNeon">@color/sunset_n</item>
+        <item name="cNeon2">@color/sunset_n2</item>
+        <item name="cNeonSoft">@color/sunset_ns</item>
+        <item name="cNeonGlow">@color/sunset_ng</item>
+        <item name="cNeonDim">@color/sunset_nd</item>
+        <item name="cNeonHi">@color/sunset_nh</item>
+        <item name="cNeonTint">@color/sunset_nt</item>
+        <item name="cNeonTint2">@color/sunset_nt2</item>
+        <item name="cText">@color/sunset_text</item>
+        <item name="cText2">@color/sunset_text2</item>
+        <item name="cMuted">@color/sunset_muted</item>
+        <item name="cMuted2">@color/sunset_muted2</item>
+        <item name="cBrand">@color/sunset_n</item>
+        <item name="cOnBrand">@color/sunset_onBrand</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+
+    <!-- ==================== VIOLET ==================== -->
+    <style name="AppTheme_Violet" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/violet_bg</item>
+        <item name="android:colorBackground">@color/violet_bg</item>
+        <item name="android:statusBarColor">@color/violet_bg2</item>
+        <item name="android:navigationBarColor">@color/violet_bg2</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColorPrimary">@color/violet_text</item>
+        <item name="android:textColorSecondary">@color/violet_text2</item>
+        <item name="android:textColorHint">@color/violet_muted2</item>
+        <item name="android:colorAccent">@color/violet_n</item>
+        <item name="android:colorControlActivated">@color/violet_n</item>
+        <item name="android:colorControlHighlight">#26A78BFA</item>
+        <item name="android:alertDialogTheme">@style/AppDialog_Violet</item>
+        <item name="cBg">@color/violet_bg</item>
+        <item name="cBg2">@color/violet_bg2</item>
+        <item name="cBgDeep">@color/violet_deep</item>
+        <item name="cSurface">@color/violet_surface</item>
+        <item name="cSurface2">@color/violet_surface2</item>
+        <item name="cSurface3">@color/violet_surface3</item>
+        <item name="cLine">@color/violet_line</item>
+        <item name="cLine2">@color/violet_line2</item>
+        <item name="cGlass">@color/violet_g</item>
+        <item name="cGlass2">@color/violet_g2</item>
+        <item name="cGlassLine">@color/violet_gl</item>
+        <item name="cGlassLine2">@color/violet_gl2</item>
+        <item name="cNeon">@color/violet_n</item>
+        <item name="cNeon2">@color/violet_n2</item>
+        <item name="cNeonSoft">@color/violet_ns</item>
+        <item name="cNeonGlow">@color/violet_ng</item>
+        <item name="cNeonDim">@color/violet_nd</item>
+        <item name="cNeonHi">@color/violet_nh</item>
+        <item name="cNeonTint">@color/violet_nt</item>
+        <item name="cNeonTint2">@color/violet_nt2</item>
+        <item name="cText">@color/violet_text</item>
+        <item name="cText2">@color/violet_text2</item>
+        <item name="cMuted">@color/violet_muted</item>
+        <item name="cMuted2">@color/violet_muted2</item>
+        <item name="cBrand">@color/violet_n</item>
+        <item name="cLike">@color/like</item>
+        <item name="cOnBrand">@color/violet_onBrand</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+
+    <style name="AppDialog_Violet" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">@color/violet_n</item>
+        <item name="android:textColorPrimary">@color/violet_text</item>
+        <item name="android:windowBackground">@drawable/bg_dialog</item>
+        <item name="android:backgroundDimAmount">0.72</item>
+        <item name="cBg">@color/violet_bg</item>
+        <item name="cBg2">@color/violet_bg2</item>
+        <item name="cBgDeep">@color/violet_deep</item>
+        <item name="cSurface">@color/violet_surface</item>
+        <item name="cSurface2">@color/violet_surface2</item>
+        <item name="cSurface3">@color/violet_surface3</item>
+        <item name="cLine">@color/violet_line</item>
+        <item name="cLine2">@color/violet_line2</item>
+        <item name="cGlass">@color/violet_g</item>
+        <item name="cGlass2">@color/violet_g2</item>
+        <item name="cGlassLine">@color/violet_gl</item>
+        <item name="cGlassLine2">@color/violet_gl2</item>
+        <item name="cNeon">@color/violet_n</item>
+        <item name="cNeon2">@color/violet_n2</item>
+        <item name="cNeonSoft">@color/violet_ns</item>
+        <item name="cNeonGlow">@color/violet_ng</item>
+        <item name="cNeonDim">@color/violet_nd</item>
+        <item name="cNeonHi">@color/violet_nh</item>
+        <item name="cNeonTint">@color/violet_nt</item>
+        <item name="cNeonTint2">@color/violet_nt2</item>
+        <item name="cText">@color/violet_text</item>
+        <item name="cText2">@color/violet_text2</item>
+        <item name="cMuted">@color/violet_muted</item>
+        <item name="cMuted2">@color/violet_muted2</item>
+        <item name="cBrand">@color/violet_n</item>
+        <item name="cOnBrand">@color/violet_onBrand</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+
+    <!-- ==================== ثيمات نيون إضافية ==================== -->
+    <style name="AppTheme_Cyberpunk" parent="AppTheme_Violet">
+        <item name="android:windowBackground">@color/cyber_bg</item>
+        <item name="android:colorBackground">@color/cyber_bg</item>
+        <item name="android:statusBarColor">@color/cyber_bg2</item>
+        <item name="android:navigationBarColor">@color/cyber_bg2</item>
+        <item name="android:textColorPrimary">@color/cyber_text</item>
+        <item name="android:textColorSecondary">@color/cyber_text2</item>
+        <item name="android:textColorHint">@color/cyber_muted2</item>
+        <item name="android:colorAccent">@color/cyber_n</item>
+        <item name="android:colorControlActivated">@color/cyber_n</item>
+        <item name="android:colorControlHighlight">@color/cyber_ns</item>
+        <item name="android:alertDialogTheme">@style/AppDialog_Cyberpunk</item>
+        <item name="cBg">@color/cyber_bg</item>
+        <item name="cBg2">@color/cyber_bg2</item>
+        <item name="cBgDeep">@color/cyber_deep</item>
+        <item name="cSurface">@color/cyber_surface</item>
+        <item name="cSurface2">@color/cyber_surface2</item>
+        <item name="cSurface3">@color/cyber_surface3</item>
+        <item name="cLine">@color/cyber_line</item>
+        <item name="cLine2">@color/cyber_line2</item>
+        <item name="cNeon">@color/cyber_n</item>
+        <item name="cNeon2">@color/cyber_n2</item>
+        <item name="cNeonSoft">@color/cyber_ns</item>
+        <item name="cNeonGlow">@color/cyber_ng</item>
+        <item name="cNeonDim">@color/cyber_nd</item>
+        <item name="cNeonHi">@color/cyber_nh</item>
+        <item name="cNeonTint">@color/cyber_nt</item>
+        <item name="cNeonTint2">@color/cyber_nt2</item>
+        <item name="cText">@color/cyber_text</item>
+        <item name="cText2">@color/cyber_text2</item>
+        <item name="cMuted">@color/cyber_muted</item>
+        <item name="cMuted2">@color/cyber_muted2</item>
+        <item name="cBrand">@color/cyber_n</item>
+        <item name="cOnBrand">@color/cyber_on</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+    <style name="AppDialog_Cyberpunk" parent="AppDialog_Violet">
+        <item name="android:colorAccent">@color/cyber_n</item>
+        <item name="android:textColorPrimary">@color/cyber_text</item>
+        <item name="android:textColorSecondary">@color/cyber_text2</item>
+        <item name="cNeon">@color/cyber_n</item>
+        <item name="cNeon2">@color/cyber_n2</item>
+        <item name="cBrand">@color/cyber_n</item>
+        <item name="cOnBrand">@color/cyber_on</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+
+    <style name="AppTheme_Ruby" parent="AppTheme_Sunset">
+        <item name="android:windowBackground">@color/ruby_bg</item>
+        <item name="android:colorBackground">@color/ruby_bg</item>
+        <item name="android:statusBarColor">@color/ruby_bg2</item>
+        <item name="android:navigationBarColor">@color/ruby_bg2</item>
+        <item name="android:textColorPrimary">@color/ruby_text</item>
+        <item name="android:textColorSecondary">@color/ruby_text2</item>
+        <item name="android:textColorHint">@color/ruby_muted2</item>
+        <item name="android:colorAccent">@color/ruby_n</item>
+        <item name="android:colorControlActivated">@color/ruby_n</item>
+        <item name="android:colorControlHighlight">@color/ruby_ns</item>
+        <item name="android:alertDialogTheme">@style/AppDialog_Ruby</item>
+        <item name="cBg">@color/ruby_bg</item>
+        <item name="cBg2">@color/ruby_bg2</item>
+        <item name="cBgDeep">@color/ruby_deep</item>
+        <item name="cSurface">@color/ruby_surface</item>
+        <item name="cSurface2">@color/ruby_surface2</item>
+        <item name="cSurface3">@color/ruby_surface3</item>
+        <item name="cLine">@color/ruby_line</item>
+        <item name="cLine2">@color/ruby_line2</item>
+        <item name="cNeon">@color/ruby_n</item>
+        <item name="cNeon2">@color/ruby_n2</item>
+        <item name="cNeonSoft">@color/ruby_ns</item>
+        <item name="cNeonGlow">@color/ruby_ng</item>
+        <item name="cNeonDim">@color/ruby_nd</item>
+        <item name="cNeonHi">@color/ruby_nh</item>
+        <item name="cNeonTint">@color/ruby_nt</item>
+        <item name="cNeonTint2">@color/ruby_nt2</item>
+        <item name="cText">@color/ruby_text</item>
+        <item name="cText2">@color/ruby_text2</item>
+        <item name="cMuted">@color/ruby_muted</item>
+        <item name="cMuted2">@color/ruby_muted2</item>
+        <item name="cBrand">@color/ruby_n</item>
+        <item name="cOnBrand">@color/ruby_on</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+    <style name="AppDialog_Ruby" parent="AppDialog_Sunset">
+        <item name="android:colorAccent">@color/ruby_n</item>
+        <item name="android:textColorPrimary">@color/ruby_text</item>
+        <item name="android:textColorSecondary">@color/ruby_text2</item>
+        <item name="cNeon">@color/ruby_n</item>
+        <item name="cNeon2">@color/ruby_n2</item>
+        <item name="cBrand">@color/ruby_n</item>
+        <item name="cOnBrand">@color/ruby_on</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+
+    <style name="AppTheme_Arctic" parent="AppTheme_Light">
+        <item name="android:windowBackground">@color/arctic_bg</item>
+        <item name="android:colorBackground">@color/arctic_bg</item>
+        <item name="android:statusBarColor">@color/arctic_bg2</item>
+        <item name="android:navigationBarColor">@color/arctic_bg2</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:textColorPrimary">@color/arctic_text</item>
+        <item name="android:textColorSecondary">@color/arctic_text2</item>
+        <item name="android:textColorHint">@color/arctic_muted2</item>
+        <item name="android:colorAccent">@color/arctic_n</item>
+        <item name="android:colorControlActivated">@color/arctic_n</item>
+        <item name="android:colorControlHighlight">@color/arctic_ns</item>
+        <item name="android:alertDialogTheme">@style/AppDialog_Arctic</item>
+        <item name="cBg">@color/arctic_bg</item>
+        <item name="cBg2">@color/arctic_bg2</item>
+        <item name="cBgDeep">@color/arctic_deep</item>
+        <item name="cSurface">@color/arctic_surface</item>
+        <item name="cSurface2">@color/arctic_surface2</item>
+        <item name="cSurface3">@color/arctic_surface3</item>
+        <item name="cLine">@color/arctic_line</item>
+        <item name="cLine2">@color/arctic_line2</item>
+        <item name="cNeon">@color/arctic_n</item>
+        <item name="cNeon2">@color/arctic_n2</item>
+        <item name="cNeonSoft">@color/arctic_ns</item>
+        <item name="cNeonGlow">@color/arctic_ng</item>
+        <item name="cNeonDim">@color/arctic_nd</item>
+        <item name="cNeonHi">@color/arctic_nh</item>
+        <item name="cNeonTint">@color/arctic_nt</item>
+        <item name="cNeonTint2">@color/arctic_nt2</item>
+        <item name="cText">@color/arctic_text</item>
+        <item name="cText2">@color/arctic_text2</item>
+        <item name="cMuted">@color/arctic_muted</item>
+        <item name="cMuted2">@color/arctic_muted2</item>
+        <item name="cBrand">@color/arctic_n</item>
+        <item name="cOnBrand">@color/arctic_on</item>
+        <item name="cSuccess">@color/success_light</item>
+        <item name="cWarn">@color/warn_light</item>
+        <item name="cDanger">@color/danger_light</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_light</item>
+    </style>
+    <style name="AppDialog_Arctic" parent="AppDialog_Light">
+        <item name="android:colorAccent">@color/arctic_n</item>
+        <item name="android:textColorPrimary">@color/arctic_text</item>
+        <item name="android:textColorSecondary">@color/arctic_text2</item>
+        <item name="cNeon">@color/arctic_n</item>
+        <item name="cNeon2">@color/arctic_n2</item>
+        <item name="cBrand">@color/arctic_n</item>
+        <item name="cOnBrand">@color/arctic_on</item>
+        <item name="cSuccess">@color/success_light</item>
+        <item name="cWarn">@color/warn_light</item>
+        <item name="cDanger">@color/danger_light</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_light</item>
+    </style>
+
+    <!-- ============ ADVANCED GLASSMORPHISM: شفافية متعددة الطبقات + نيون تفاعلي ============ -->
+    <style name="AppTheme_AdvancedGlass" parent="AppTheme">
+        <item name="android:windowBackground">@color/glass_bg</item>
+        <item name="android:colorBackground">@color/glass_bg</item>
+        <item name="android:statusBarColor">@color/glass_bg2</item>
+        <item name="android:navigationBarColor">@color/glass_bg2</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColorPrimary">@color/glass_text</item>
+        <item name="android:textColorSecondary">@color/glass_text2</item>
+        <item name="android:textColorHint">@color/glass_muted2</item>
+        <item name="android:colorAccent">@color/glass_neon</item>
+        <item name="android:colorControlActivated">@color/glass_neon</item>
+        <item name="android:colorControlHighlight">@color/glass_neon_soft</item>
+        <item name="android:alertDialogTheme">@style/AppDialog_AdvancedGlass</item>
+        <item name="cBg">@color/glass_bg</item>
+        <item name="cBg2">@color/glass_bg2</item>
+        <item name="cBgDeep">@color/glass_deep</item>
+        <item name="cSurface">@color/glass_surface</item>
+        <item name="cSurface2">@color/glass_surface2</item>
+        <item name="cSurface3">@color/glass_surface3</item>
+        <item name="cLine">@color/glass_line</item>
+        <item name="cLine2">@color/glass_line2</item>
+        <item name="cGlass">@color/glass_fill</item>
+        <item name="cGlass2">@color/glass_fill2</item>
+        <item name="cGlassLine">@color/glass_outline</item>
+        <item name="cGlassLine2">@color/glass_outline2</item>
+        <item name="cNeon">@color/glass_neon</item>
+        <item name="cNeon2">@color/glass_neon2</item>
+        <item name="cNeonSoft">@color/glass_neon_soft</item>
+        <item name="cNeonGlow">@color/glass_neon_glow</item>
+        <item name="cNeonDim">@color/glass_neon_dim</item>
+        <item name="cNeonHi">@color/glass_neon_hi</item>
+        <item name="cNeonTint">@color/glass_neon_tint</item>
+        <item name="cNeonTint2">@color/glass_neon_tint2</item>
+        <item name="cText">@color/glass_text</item>
+        <item name="cText2">@color/glass_text2</item>
+        <item name="cMuted">@color/glass_muted</item>
+        <item name="cMuted2">@color/glass_muted2</item>
+        <item name="cBrand">@color/glass_neon</item>
+        <item name="cOnBrand">@color/glass_on_brand</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+    <style name="AppDialog_AdvancedGlass" parent="AppDialog">
+        <item name="android:colorAccent">@color/glass_neon</item>
+        <item name="android:textColorPrimary">@color/glass_text</item>
+        <item name="android:textColorSecondary">@color/glass_text2</item>
+        <item name="cBg">@color/glass_bg</item>
+        <item name="cBg2">@color/glass_bg2</item>
+        <item name="cBgDeep">@color/glass_deep</item>
+        <item name="cSurface">@color/glass_surface</item>
+        <item name="cSurface2">@color/glass_surface2</item>
+        <item name="cSurface3">@color/glass_surface3</item>
+        <item name="cLine">@color/glass_line</item>
+        <item name="cLine2">@color/glass_line2</item>
+        <item name="cGlass">@color/glass_fill</item>
+        <item name="cGlass2">@color/glass_fill2</item>
+        <item name="cGlassLine">@color/glass_outline</item>
+        <item name="cGlassLine2">@color/glass_outline2</item>
+        <item name="cNeon">@color/glass_neon</item>
+        <item name="cNeon2">@color/glass_neon2</item>
+        <item name="cNeonSoft">@color/glass_neon_soft</item>
+        <item name="cNeonGlow">@color/glass_neon_glow</item>
+        <item name="cNeonDim">@color/glass_neon_dim</item>
+        <item name="cNeonHi">@color/glass_neon_hi</item>
+        <item name="cNeonTint">@color/glass_neon_tint</item>
+        <item name="cNeonTint2">@color/glass_neon_tint2</item>
+        <item name="cText">@color/glass_text</item>
+        <item name="cText2">@color/glass_text2</item>
+        <item name="cMuted">@color/glass_muted</item>
+        <item name="cMuted2">@color/glass_muted2</item>
+        <item name="cBrand">@color/glass_neon</item>
+        <item name="cOnBrand">@color/glass_on_brand</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+
+    <!-- ==================== أنماط مشتركة ==================== -->
+    <style name="Pill">
+        <item name="android:textSize">10.5sp</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:paddingTop">4dp</item>
+        <item name="android:paddingBottom">4dp</item>
+        <item name="android:textColor">@color/muted</item>
+        <item name="android:background">@drawable/bg_pill</item>
+    </style>
+
+    <style name="SectionLabel">
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/cMuted2</item>
+        <item name="android:letterSpacing">0.06</item>
+        <item name="android:paddingStart">6dp</item>
+        <item name="android:paddingBottom">9dp</item>
+        <item name="android:paddingTop">4dp</item>
+    </style>
+
+    <!--
+      أزرار موحّدة — نفس المقاسات والمسافات في كل التطبيق:
+      • BtnPrimary : أساسي (نيون) · BtnGhost : ثانوي (زجاج) · BtnLink : رابط نصّي
+      الألوان من الثيم (?attr) عشان كل ثيم يطلع زي بعضه.
+    -->
+    <style name="BtnPrimary">
+        <item name="android:layout_height">52dp</item>
+        <item name="android:background">@drawable/bg_btn_primary</item>
+        <item name="android:textColor">?attr/cOnBrand</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:paddingStart">18dp</item>
+        <item name="android:paddingEnd">18dp</item>
+        <item name="android:elevation">4dp</item>
+        <item name="android:stateListAnimator">@animator/btn_press</item>
+    </style>
+
+    <!-- زر زجاجي ثانوي -->
+    <style name="BtnGhost">
+        <item name="android:layout_height">48dp</item>
+        <item name="android:background">@drawable/bg_btn_ghost</item>
+        <item name="android:textColor">?attr/cText</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:paddingStart">18dp</item>
+        <item name="android:paddingEnd">18dp</item>
+        <item name="android:elevation">1dp</item>
+        <item name="android:stateListAnimator">@animator/btn_press</item>
+    </style>
+
+    <!-- زر tertiary: رابط نصّي (زي «تغيير السيرفر») -->
+    <style name="BtnLink">
+        <item name="android:layout_height">40dp</item>
+        <item name="android:background">?android:attr/selectableItemBackgroundBorderless</item>
+        <item name="android:textColor">?attr/cMuted2</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+    </style>
+
+    <!-- حقل إدخال زجاجي -->
+    <style name="FieldGlass">
+        <item name="android:layout_height">50dp</item>
+        <item name="android:background">@drawable/bg_input_field</item>
+        <item name="android:textColor">?attr/cText</item>
+        <item name="android:textColorHint">?attr/cMuted2</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:maxLines">1</item>
+    </style>
+
+
+    <!-- ============ شاشة البداية: بتضمن إن التطبيق مش بيفتح شاشة سودا ============ -->
+
+
+    <!-- Five new signature palettes -->
+    <style name="AppTheme_Aurora" parent="AppTheme">
+        <item name="android:windowBackground">@color/aurora_bg</item>
+        <item name="android:colorBackground">@color/aurora_bg</item>
+        <item name="android:statusBarColor">@color/aurora_bg2</item>
+        <item name="android:navigationBarColor">@color/aurora_bg2</item>
+        <item name="android:textColorPrimary">@color/aurora_text</item>
+        <item name="android:textColorSecondary">@color/aurora_text2</item>
+        <item name="android:textColorHint">@color/aurora_muted2</item>
+        <item name="android:colorAccent">@color/aurora_n</item>
+        <item name="android:colorControlActivated">@color/aurora_n</item>
+        <item name="android:colorControlHighlight">@color/aurora_ns</item>
+        <item name="android:alertDialogTheme">@style/AppDialog_Aurora</item>
+        <item name="cBg">@color/aurora_bg</item>
+        <item name="cBg2">@color/aurora_bg2</item>
+        <item name="cBgDeep">@color/aurora_deep</item>
+        <item name="cSurface">@color/aurora_surface</item>
+        <item name="cSurface2">@color/aurora_surface2</item>
+        <item name="cSurface3">@color/aurora_surface3</item>
+        <item name="cLine">@color/aurora_line</item>
+        <item name="cLine2">@color/aurora_line2</item>
+        <item name="cGlass">@color/aurora_g</item>
+        <item name="cGlass2">@color/aurora_g2</item>
+        <item name="cGlassLine">@color/aurora_gl</item>
+        <item name="cGlassLine2">@color/aurora_gl2</item>
+        <item name="cNeon">@color/aurora_n</item>
+        <item name="cNeon2">@color/aurora_n2</item>
+        <item name="cNeonSoft">@color/aurora_ns</item>
+        <item name="cNeonGlow">@color/aurora_ng</item>
+        <item name="cNeonDim">@color/aurora_nd</item>
+        <item name="cNeonHi">@color/aurora_nh</item>
+        <item name="cNeonTint">@color/aurora_nt</item>
+        <item name="cNeonTint2">@color/aurora_nt2</item>
+        <item name="cText">@color/aurora_text</item>
+        <item name="cText2">@color/aurora_text2</item>
+        <item name="cMuted">@color/aurora_muted</item>
+        <item name="cMuted2">@color/aurora_muted2</item>
+        <item name="cBrand">@color/aurora_n</item>
+        <item name="cOnBrand">@color/aurora_on</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="AppDialog_Aurora" parent="AppDialog">
+        <item name="android:colorAccent">@color/aurora_n</item>
+        <item name="android:textColorPrimary">@color/aurora_text</item>
+        <item name="android:textColorSecondary">@color/aurora_text2</item>
+        <item name="cNeon">@color/aurora_n</item>
+        <item name="cNeon2">@color/aurora_n2</item>
+        <item name="cBrand">@color/aurora_n</item>
+        <item name="cOnBrand">@color/aurora_on</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+    <style name="AppTheme_NoirGold" parent="AppTheme">
+        <item name="android:windowBackground">@color/noir_bg</item>
+        <item name="android:colorBackground">@color/noir_bg</item>
+        <item name="android:statusBarColor">@color/noir_bg2</item>
+        <item name="android:navigationBarColor">@color/noir_bg2</item>
+        <item name="android:textColorPrimary">@color/noir_text</item>
+        <item name="android:textColorSecondary">@color/noir_text2</item>
+        <item name="android:textColorHint">@color/noir_muted2</item>
+        <item name="android:colorAccent">@color/noir_n</item>
+        <item name="android:colorControlActivated">@color/noir_n</item>
+        <item name="android:colorControlHighlight">@color/noir_ns</item>
+        <item name="android:alertDialogTheme">@style/AppDialog_NoirGold</item>
+        <item name="cBg">@color/noir_bg</item>
+        <item name="cBg2">@color/noir_bg2</item>
+        <item name="cBgDeep">@color/noir_deep</item>
+        <item name="cSurface">@color/noir_surface</item>
+        <item name="cSurface2">@color/noir_surface2</item>
+        <item name="cSurface3">@color/noir_surface3</item>
+        <item name="cLine">@color/noir_line</item>
+        <item name="cLine2">@color/noir_line2</item>
+        <item name="cGlass">@color/noir_g</item>
+        <item name="cGlass2">@color/noir_g2</item>
+        <item name="cGlassLine">@color/noir_gl</item>
+        <item name="cGlassLine2">@color/noir_gl2</item>
+        <item name="cNeon">@color/noir_n</item>
+        <item name="cNeon2">@color/noir_n2</item>
+        <item name="cNeonSoft">@color/noir_ns</item>
+        <item name="cNeonGlow">@color/noir_ng</item>
+        <item name="cNeonDim">@color/noir_nd</item>
+        <item name="cNeonHi">@color/noir_nh</item>
+        <item name="cNeonTint">@color/noir_nt</item>
+        <item name="cNeonTint2">@color/noir_nt2</item>
+        <item name="cText">@color/noir_text</item>
+        <item name="cText2">@color/noir_text2</item>
+        <item name="cMuted">@color/noir_muted</item>
+        <item name="cMuted2">@color/noir_muted2</item>
+        <item name="cBrand">@color/noir_n</item>
+        <item name="cOnBrand">@color/noir_on</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="AppDialog_NoirGold" parent="AppDialog">
+        <item name="android:colorAccent">@color/noir_n</item>
+        <item name="android:textColorPrimary">@color/noir_text</item>
+        <item name="android:textColorSecondary">@color/noir_text2</item>
+        <item name="cNeon">@color/noir_n</item>
+        <item name="cNeon2">@color/noir_n2</item>
+        <item name="cBrand">@color/noir_n</item>
+        <item name="cOnBrand">@color/noir_on</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+    <style name="AppTheme_Sakura" parent="AppTheme_Light">
+        <item name="android:windowBackground">@color/sakura_bg</item>
+        <item name="android:colorBackground">@color/sakura_bg</item>
+        <item name="android:statusBarColor">@color/sakura_bg2</item>
+        <item name="android:navigationBarColor">@color/sakura_bg2</item>
+        <item name="android:textColorPrimary">@color/sakura_text</item>
+        <item name="android:textColorSecondary">@color/sakura_text2</item>
+        <item name="android:textColorHint">@color/sakura_muted2</item>
+        <item name="android:colorAccent">@color/sakura_n</item>
+        <item name="android:colorControlActivated">@color/sakura_n</item>
+        <item name="android:colorControlHighlight">@color/sakura_ns</item>
+        <item name="android:alertDialogTheme">@style/AppDialog_Sakura</item>
+        <item name="cBg">@color/sakura_bg</item>
+        <item name="cBg2">@color/sakura_bg2</item>
+        <item name="cBgDeep">@color/sakura_deep</item>
+        <item name="cSurface">@color/sakura_surface</item>
+        <item name="cSurface2">@color/sakura_surface2</item>
+        <item name="cSurface3">@color/sakura_surface3</item>
+        <item name="cLine">@color/sakura_line</item>
+        <item name="cLine2">@color/sakura_line2</item>
+        <item name="cGlass">@color/sakura_g</item>
+        <item name="cGlass2">@color/sakura_g2</item>
+        <item name="cGlassLine">@color/sakura_gl</item>
+        <item name="cGlassLine2">@color/sakura_gl2</item>
+        <item name="cNeon">@color/sakura_n</item>
+        <item name="cNeon2">@color/sakura_n2</item>
+        <item name="cNeonSoft">@color/sakura_ns</item>
+        <item name="cNeonGlow">@color/sakura_ng</item>
+        <item name="cNeonDim">@color/sakura_nd</item>
+        <item name="cNeonHi">@color/sakura_nh</item>
+        <item name="cNeonTint">@color/sakura_nt</item>
+        <item name="cNeonTint2">@color/sakura_nt2</item>
+        <item name="cText">@color/sakura_text</item>
+        <item name="cText2">@color/sakura_text2</item>
+        <item name="cMuted">@color/sakura_muted</item>
+        <item name="cMuted2">@color/sakura_muted2</item>
+        <item name="cBrand">@color/sakura_n</item>
+        <item name="cOnBrand">@color/sakura_on</item>
+        <item name="cSuccess">@color/success_light</item>
+        <item name="cWarn">@color/warn_light</item>
+        <item name="cDanger">@color/danger_light</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_light</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="AppDialog_Sakura" parent="AppDialog_Light">
+        <item name="android:colorAccent">@color/sakura_n</item>
+        <item name="android:textColorPrimary">@color/sakura_text</item>
+        <item name="android:textColorSecondary">@color/sakura_text2</item>
+        <item name="cNeon">@color/sakura_n</item>
+        <item name="cNeon2">@color/sakura_n2</item>
+        <item name="cBrand">@color/sakura_n</item>
+        <item name="cOnBrand">@color/sakura_on</item>
+        <item name="cSuccess">@color/success_light</item>
+        <item name="cWarn">@color/warn_light</item>
+        <item name="cDanger">@color/danger_light</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_light</item>
+    </style>
+    <style name="AppTheme_Cobalt" parent="AppTheme">
+        <item name="android:windowBackground">@color/cobalt_bg</item>
+        <item name="android:colorBackground">@color/cobalt_bg</item>
+        <item name="android:statusBarColor">@color/cobalt_bg2</item>
+        <item name="android:navigationBarColor">@color/cobalt_bg2</item>
+        <item name="android:textColorPrimary">@color/cobalt_text</item>
+        <item name="android:textColorSecondary">@color/cobalt_text2</item>
+        <item name="android:textColorHint">@color/cobalt_muted2</item>
+        <item name="android:colorAccent">@color/cobalt_n</item>
+        <item name="android:colorControlActivated">@color/cobalt_n</item>
+        <item name="android:colorControlHighlight">@color/cobalt_ns</item>
+        <item name="android:alertDialogTheme">@style/AppDialog_Cobalt</item>
+        <item name="cBg">@color/cobalt_bg</item>
+        <item name="cBg2">@color/cobalt_bg2</item>
+        <item name="cBgDeep">@color/cobalt_deep</item>
+        <item name="cSurface">@color/cobalt_surface</item>
+        <item name="cSurface2">@color/cobalt_surface2</item>
+        <item name="cSurface3">@color/cobalt_surface3</item>
+        <item name="cLine">@color/cobalt_line</item>
+        <item name="cLine2">@color/cobalt_line2</item>
+        <item name="cGlass">@color/cobalt_g</item>
+        <item name="cGlass2">@color/cobalt_g2</item>
+        <item name="cGlassLine">@color/cobalt_gl</item>
+        <item name="cGlassLine2">@color/cobalt_gl2</item>
+        <item name="cNeon">@color/cobalt_n</item>
+        <item name="cNeon2">@color/cobalt_n2</item>
+        <item name="cNeonSoft">@color/cobalt_ns</item>
+        <item name="cNeonGlow">@color/cobalt_ng</item>
+        <item name="cNeonDim">@color/cobalt_nd</item>
+        <item name="cNeonHi">@color/cobalt_nh</item>
+        <item name="cNeonTint">@color/cobalt_nt</item>
+        <item name="cNeonTint2">@color/cobalt_nt2</item>
+        <item name="cText">@color/cobalt_text</item>
+        <item name="cText2">@color/cobalt_text2</item>
+        <item name="cMuted">@color/cobalt_muted</item>
+        <item name="cMuted2">@color/cobalt_muted2</item>
+        <item name="cBrand">@color/cobalt_n</item>
+        <item name="cOnBrand">@color/cobalt_on</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="AppDialog_Cobalt" parent="AppDialog">
+        <item name="android:colorAccent">@color/cobalt_n</item>
+        <item name="android:textColorPrimary">@color/cobalt_text</item>
+        <item name="android:textColorSecondary">@color/cobalt_text2</item>
+        <item name="cNeon">@color/cobalt_n</item>
+        <item name="cNeon2">@color/cobalt_n2</item>
+        <item name="cBrand">@color/cobalt_n</item>
+        <item name="cOnBrand">@color/cobalt_on</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+    <style name="AppTheme_Sandstone" parent="AppTheme_Light">
+        <item name="android:windowBackground">@color/sand_bg</item>
+        <item name="android:colorBackground">@color/sand_bg</item>
+        <item name="android:statusBarColor">@color/sand_bg2</item>
+        <item name="android:navigationBarColor">@color/sand_bg2</item>
+        <item name="android:textColorPrimary">@color/sand_text</item>
+        <item name="android:textColorSecondary">@color/sand_text2</item>
+        <item name="android:textColorHint">@color/sand_muted2</item>
+        <item name="android:colorAccent">@color/sand_n</item>
+        <item name="android:colorControlActivated">@color/sand_n</item>
+        <item name="android:colorControlHighlight">@color/sand_ns</item>
+        <item name="android:alertDialogTheme">@style/AppDialog_Sandstone</item>
+        <item name="cBg">@color/sand_bg</item>
+        <item name="cBg2">@color/sand_bg2</item>
+        <item name="cBgDeep">@color/sand_deep</item>
+        <item name="cSurface">@color/sand_surface</item>
+        <item name="cSurface2">@color/sand_surface2</item>
+        <item name="cSurface3">@color/sand_surface3</item>
+        <item name="cLine">@color/sand_line</item>
+        <item name="cLine2">@color/sand_line2</item>
+        <item name="cGlass">@color/sand_g</item>
+        <item name="cGlass2">@color/sand_g2</item>
+        <item name="cGlassLine">@color/sand_gl</item>
+        <item name="cGlassLine2">@color/sand_gl2</item>
+        <item name="cNeon">@color/sand_n</item>
+        <item name="cNeon2">@color/sand_n2</item>
+        <item name="cNeonSoft">@color/sand_ns</item>
+        <item name="cNeonGlow">@color/sand_ng</item>
+        <item name="cNeonDim">@color/sand_nd</item>
+        <item name="cNeonHi">@color/sand_nh</item>
+        <item name="cNeonTint">@color/sand_nt</item>
+        <item name="cNeonTint2">@color/sand_nt2</item>
+        <item name="cText">@color/sand_text</item>
+        <item name="cText2">@color/sand_text2</item>
+        <item name="cMuted">@color/sand_muted</item>
+        <item name="cMuted2">@color/sand_muted2</item>
+        <item name="cBrand">@color/sand_n</item>
+        <item name="cOnBrand">@color/sand_on</item>
+        <item name="cSuccess">@color/success_light</item>
+        <item name="cWarn">@color/warn_light</item>
+        <item name="cDanger">@color/danger_light</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_light</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="AppDialog_Sandstone" parent="AppDialog_Light">
+        <item name="android:colorAccent">@color/sand_n</item>
+        <item name="android:textColorPrimary">@color/sand_text</item>
+        <item name="android:textColorSecondary">@color/sand_text2</item>
+        <item name="cNeon">@color/sand_n</item>
+        <item name="cNeon2">@color/sand_n2</item>
+        <item name="cBrand">@color/sand_n</item>
+        <item name="cOnBrand">@color/sand_on</item>
+        <item name="cSuccess">@color/success_light</item>
+        <item name="cWarn">@color/warn_light</item>
+        <item name="cDanger">@color/danger_light</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_light</item>
+    </style>
+
+    <!-- ==================== MONOLITH (أسود + كهرماني) ==================== -->
+    <style name="AppTheme_Monolith" parent="AppTheme">
+        <item name="android:windowBackground">@color/monolith_bg</item>
+        <item name="android:colorBackground">@color/monolith_bg</item>
+        <item name="android:statusBarColor">@color/monolith_bg2</item>
+        <item name="android:navigationBarColor">@color/monolith_bg2</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColorPrimary">@color/monolith_text</item>
+        <item name="android:textColorSecondary">@color/monolith_text2</item>
+        <item name="android:textColorHint">@color/monolith_muted2</item>
+        <item name="android:colorAccent">@color/monolith_n</item>
+        <item name="android:colorControlActivated">@color/monolith_n</item>
+        <item name="android:colorControlHighlight">@color/monolith_ns</item>
+        <item name="android:alertDialogTheme">@style/AppDialog_Monolith</item>
+        <item name="cBg">@color/monolith_bg</item>
+        <item name="cBg2">@color/monolith_bg2</item>
+        <item name="cBgDeep">@color/monolith_deep</item>
+        <item name="cSurface">@color/monolith_surface</item>
+        <item name="cSurface2">@color/monolith_surface2</item>
+        <item name="cSurface3">@color/monolith_surface3</item>
+        <item name="cLine">@color/monolith_line</item>
+        <item name="cLine2">@color/monolith_line2</item>
+        <item name="cGlass">@color/monolith_g</item>
+        <item name="cGlass2">@color/monolith_g2</item>
+        <item name="cGlassLine">@color/monolith_gl</item>
+        <item name="cGlassLine2">@color/monolith_gl2</item>
+        <item name="cNeon">@color/monolith_n</item>
+        <item name="cNeon2">@color/monolith_n2</item>
+        <item name="cNeonSoft">@color/monolith_ns</item>
+        <item name="cNeonGlow">@color/monolith_ng</item>
+        <item name="cNeonDim">@color/monolith_nd</item>
+        <item name="cNeonHi">@color/monolith_nh</item>
+        <item name="cNeonTint">@color/monolith_nt</item>
+        <item name="cNeonTint2">@color/monolith_nt2</item>
+        <item name="cText">@color/monolith_text</item>
+        <item name="cText2">@color/monolith_text2</item>
+        <item name="cMuted">@color/monolith_muted</item>
+        <item name="cMuted2">@color/monolith_muted2</item>
+        <item name="cBrand">@color/monolith_n</item>
+        <item name="cOnBrand">@color/monolith_on</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+
+    <style name="AppDialog_Monolith" parent="AppDialog">
+        <item name="android:colorAccent">@color/monolith_n</item>
+        <item name="android:textColorPrimary">@color/monolith_text</item>
+        <item name="android:textColorSecondary">@color/monolith_text2</item>
+        <item name="cNeon">@color/monolith_n</item>
+        <item name="cNeon2">@color/monolith_n2</item>
+        <item name="cBrand">@color/monolith_n</item>
+        <item name="cOnBrand">@color/monolith_on</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+
+    <!-- ==================== AURUM (فاخر + خلفية متحركة) ==================== -->
+    <style name="AppTheme_Aurum" parent="AppTheme">
+        <item name="android:windowBackground">@color/aurum_bg</item>
+        <item name="android:colorBackground">@color/aurum_bg</item>
+        <item name="android:statusBarColor">@color/aurum_bg2</item>
+        <item name="android:navigationBarColor">@color/aurum_bg2</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColorPrimary">@color/aurum_text</item>
+        <item name="android:textColorSecondary">@color/aurum_text2</item>
+        <item name="android:textColorHint">@color/aurum_muted2</item>
+        <item name="android:colorAccent">@color/aurum_n</item>
+        <item name="android:colorControlActivated">@color/aurum_n</item>
+        <item name="android:colorControlHighlight">@color/aurum_ns</item>
+        <item name="android:alertDialogTheme">@style/AppDialog_Aurum</item>
+        <item name="cBg">@color/aurum_bg</item>
+        <item name="cBg2">@color/aurum_bg2</item>
+        <item name="cBgDeep">@color/aurum_deep</item>
+        <item name="cSurface">@color/aurum_surface</item>
+        <item name="cSurface2">@color/aurum_surface2</item>
+        <item name="cSurface3">@color/aurum_surface3</item>
+        <item name="cLine">@color/aurum_line</item>
+        <item name="cLine2">@color/aurum_line2</item>
+        <item name="cGlass">@color/aurum_g</item>
+        <item name="cGlass2">@color/aurum_g2</item>
+        <item name="cGlassLine">@color/aurum_gl</item>
+        <item name="cGlassLine2">@color/aurum_gl2</item>
+        <item name="cNeon">@color/aurum_n</item>
+        <item name="cNeon2">@color/aurum_n2</item>
+        <item name="cNeonSoft">@color/aurum_ns</item>
+        <item name="cNeonGlow">@color/aurum_ng</item>
+        <item name="cNeonDim">@color/aurum_nd</item>
+        <item name="cNeonHi">@color/aurum_nh</item>
+        <item name="cNeonTint">@color/aurum_nt</item>
+        <item name="cNeonTint2">@color/aurum_nt2</item>
+        <item name="cText">@color/aurum_text</item>
+        <item name="cText2">@color/aurum_text2</item>
+        <item name="cMuted">@color/aurum_muted</item>
+        <item name="cMuted2">@color/aurum_muted2</item>
+        <item name="cBrand">@color/aurum_n</item>
+        <item name="cOnBrand">@color/aurum_on</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+
+    <style name="AppDialog_Aurum" parent="AppDialog">
+        <item name="android:colorAccent">@color/aurum_n</item>
+        <item name="android:textColorPrimary">@color/aurum_text</item>
+        <item name="android:textColorSecondary">@color/aurum_text2</item>
+        <item name="cNeon">@color/aurum_n</item>
+        <item name="cNeon2">@color/aurum_n2</item>
+        <item name="cBrand">@color/aurum_n</item>
+        <item name="cOnBrand">@color/aurum_on</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+
+    <!-- ============ Spectrum — طيف ملوّن ============ -->
+    <style name="AppTheme_Spectrum" parent="AppTheme">
+        <item name="android:windowBackground">@color/spectrum_bg</item>
+        <item name="android:colorBackground">@color/spectrum_bg</item>
+        <item name="android:statusBarColor">@color/spectrum_bg2</item>
+        <item name="android:navigationBarColor">@color/spectrum_bg2</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColorPrimary">@color/spectrum_text</item>
+        <item name="android:textColorSecondary">@color/spectrum_text2</item>
+        <item name="android:textColorHint">@color/spectrum_muted2</item>
+        <item name="android:colorAccent">@color/spectrum_n</item>
+        <item name="android:colorControlActivated">@color/spectrum_n</item>
+        <item name="android:colorControlHighlight">@color/spectrum_ns</item>
+        <item name="android:alertDialogTheme">@style/AppDialog_Spectrum</item>
+        <item name="cBg">@color/spectrum_bg</item>
+        <item name="cBg2">@color/spectrum_bg2</item>
+        <item name="cBgDeep">@color/spectrum_deep</item>
+        <item name="cSurface">@color/spectrum_surface</item>
+        <item name="cSurface2">@color/spectrum_surface2</item>
+        <item name="cSurface3">@color/spectrum_surface3</item>
+        <item name="cLine">@color/spectrum_line</item>
+        <item name="cLine2">@color/spectrum_line2</item>
+        <item name="cGlass">@color/spectrum_g</item>
+        <item name="cGlass2">@color/spectrum_g2</item>
+        <item name="cGlassLine">@color/spectrum_gl</item>
+        <item name="cGlassLine2">@color/spectrum_gl2</item>
+        <item name="cNeon">@color/spectrum_n</item>
+        <item name="cNeon2">@color/spectrum_n2</item>
+        <item name="cNeonSoft">@color/spectrum_ns</item>
+        <item name="cNeonGlow">@color/spectrum_ng</item>
+        <item name="cNeonDim">@color/spectrum_nd</item>
+        <item name="cNeonHi">@color/spectrum_nh</item>
+        <item name="cNeonTint">@color/spectrum_nt</item>
+        <item name="cNeonTint2">@color/spectrum_nt2</item>
+        <item name="cText">@color/spectrum_text</item>
+        <item name="cText2">@color/spectrum_text2</item>
+        <item name="cMuted">@color/spectrum_muted</item>
+        <item name="cMuted2">@color/spectrum_muted2</item>
+        <item name="cBrand">@color/spectrum_n</item>
+        <item name="cOnBrand">@color/spectrum_on</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+
+    <style name="AppDialog_Spectrum" parent="AppDialog">
+        <item name="android:colorAccent">@color/spectrum_n</item>
+        <item name="android:textColorPrimary">@color/spectrum_text</item>
+        <item name="android:textColorSecondary">@color/spectrum_text2</item>
+        <item name="cNeon">@color/spectrum_n</item>
+        <item name="cNeon2">@color/spectrum_n2</item>
+        <item name="cBrand">@color/spectrum_n</item>
+        <item name="cOnBrand">@color/spectrum_on</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+
+    <!-- ============ Prism — سماوي/ليموني ============ -->
+    <style name="AppTheme_Prism" parent="AppTheme">
+        <item name="android:windowBackground">@color/prism_bg</item>
+        <item name="android:colorBackground">@color/prism_bg</item>
+        <item name="android:statusBarColor">@color/prism_bg2</item>
+        <item name="android:navigationBarColor">@color/prism_bg2</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColorPrimary">@color/prism_text</item>
+        <item name="android:textColorSecondary">@color/prism_text2</item>
+        <item name="android:textColorHint">@color/prism_muted2</item>
+        <item name="android:colorAccent">@color/prism_n</item>
+        <item name="android:colorControlActivated">@color/prism_n</item>
+        <item name="android:colorControlHighlight">@color/prism_ns</item>
+        <item name="android:alertDialogTheme">@style/AppDialog_Prism</item>
+        <item name="cBg">@color/prism_bg</item>
+        <item name="cBg2">@color/prism_bg2</item>
+        <item name="cBgDeep">@color/prism_deep</item>
+        <item name="cSurface">@color/prism_surface</item>
+        <item name="cSurface2">@color/prism_surface2</item>
+        <item name="cSurface3">@color/prism_surface3</item>
+        <item name="cLine">@color/prism_line</item>
+        <item name="cLine2">@color/prism_line2</item>
+        <item name="cGlass">@color/prism_g</item>
+        <item name="cGlass2">@color/prism_g2</item>
+        <item name="cGlassLine">@color/prism_gl</item>
+        <item name="cGlassLine2">@color/prism_gl2</item>
+        <item name="cNeon">@color/prism_n</item>
+        <item name="cNeon2">@color/prism_n2</item>
+        <item name="cNeonSoft">@color/prism_ns</item>
+        <item name="cNeonGlow">@color/prism_ng</item>
+        <item name="cNeonDim">@color/prism_nd</item>
+        <item name="cNeonHi">@color/prism_nh</item>
+        <item name="cNeonTint">@color/prism_nt</item>
+        <item name="cNeonTint2">@color/prism_nt2</item>
+        <item name="cText">@color/prism_text</item>
+        <item name="cText2">@color/prism_text2</item>
+        <item name="cMuted">@color/prism_muted</item>
+        <item name="cMuted2">@color/prism_muted2</item>
+        <item name="cBrand">@color/prism_n</item>
+        <item name="cOnBrand">@color/prism_on</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+
+    <style name="AppDialog_Prism" parent="AppDialog">
+        <item name="android:colorAccent">@color/prism_n</item>
+        <item name="android:textColorPrimary">@color/prism_text</item>
+        <item name="android:textColorSecondary">@color/prism_text2</item>
+        <item name="cNeon">@color/prism_n</item>
+        <item name="cNeon2">@color/prism_n2</item>
+        <item name="cBrand">@color/prism_n</item>
+        <item name="cOnBrand">@color/prism_on</item>
+        <item name="cSuccess">@color/brand</item>
+        <item name="cWarn">@color/amber</item>
+        <item name="cDanger">@color/danger</item>
+        <item name="cOnDanger">@color/on_danger</item>
+        <item name="cErrorText">@color/danger_neon</item>
+    </style>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- رد فعل ضغط فاخر للأزرار -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <set>
+            <objectAnimator android:propertyName="translationZ" android:duration="90"
+                android:valueTo="0" android:valueType="floatType"/>
+            <objectAnimator android:propertyName="scaleX" android:duration="90"
+                android:valueTo="0.975" android:valueType="floatType"/>
+            <objectAnimator android:propertyName="scaleY" android:duration="90"
+                android:valueTo="0.975" android:valueType="floatType"/>
+        </set>
+    </item>
+    <item>
+        <set>
+            <objectAnimator android:propertyName="translationZ" android:duration="180"
+                android:valueTo="4" android:valueType="floatType"/>
+            <objectAnimator android:propertyName="scaleX" android:duration="180"
+                android:valueTo="1" android:valueType="floatType"/>
+            <objectAnimator android:propertyName="scaleY" android:duration="180"
+                android:valueTo="1" android:valueType="floatType"/>
+        </set>
+    </item>
+</selector>

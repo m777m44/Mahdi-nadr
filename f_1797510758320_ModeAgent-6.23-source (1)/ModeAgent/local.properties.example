@@ -1,0 +1,2 @@
+# انسخ الملف ده باسم local.properties وعدّل المسار لو الاستوديو مظبطوش تلقائيًا
+sdk.dir=/path/to/Android/Sdk

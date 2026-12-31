@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- قواعد النسخ الاحتياطي: نخلي أندرويد ياخد بصمة الجهاز ضمن الـ backup
+     عشان ترجع لو المستخدم مسح التطبيق وثبته تاني من نفس حساب جوجل. -->
+<full-backup-content>
+    <include domain="file" path="." />
+    <include domain="sharedpref" path="." />
+    <exclude domain="cache" path="." />
+</full-backup-content>

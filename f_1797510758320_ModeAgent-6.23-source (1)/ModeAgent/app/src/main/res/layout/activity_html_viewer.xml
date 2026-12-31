@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  مشغّل HTML — واجهة عارض ويب:
+  شريط علوي (هوية + أدوات) · شريط عنوان (URL قابل للكتابة) · شريط تحميل ·
+  منطقة العرض (WebView + وضع المصدر) · شريط سفلي (تنقّل + تكبير + فتح خارجي)
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_app">
+
+    <!-- ================= الشريط العلوي ================= -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="56dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_topbar"
+        android:paddingStart="10dp"
+        android:paddingEnd="8dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp">
+
+        <ImageButton
+            android:id="@+id/hvBack"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:background="@drawable/bg_icon_btn"
+            android:padding="8dp"
+            android:src="@drawable/ic_back"
+            android:tint="?attr/cText2"
+            android:contentDescription="رجوع"/>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="6dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/hvTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="معاينة HTML"
+                android:textColor="?attr/cText"
+                android:textSize="13.5sp"
+                android:textStyle="bold"
+                android:maxLines="1"
+                android:ellipsize="middle"/>
+
+            <TextView
+                android:id="@+id/hvSub"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:text="—"
+                android:textColor="?attr/cMuted2"
+                android:textSize="9.5sp"
+                android:maxLines="1"
+                android:ellipsize="middle"/>
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/hvCode"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:background="@drawable/bg_icon_btn"
+            android:padding="8dp"
+            android:src="@drawable/ic_code"
+            android:tint="?attr/cText2"
+            android:contentDescription="عرض الكود المصدر"/>
+
+        <ImageButton
+            android:id="@+id/hvReload"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:background="@drawable/bg_icon_btn"
+            android:padding="8dp"
+            android:src="@drawable/ic_refresh"
+            android:tint="?attr/cText2"
+            android:contentDescription="تحديث"/>
+
+        <ImageButton
+            android:id="@+id/hvShare"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:background="@drawable/bg_icon_btn"
+            android:padding="8dp"
+            android:src="@drawable/ic_share"
+            android:tint="?attr/cText2"
+            android:contentDescription="مشاركة"/>
+
+        <ImageButton
+            android:id="@+id/hvExternal"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:layout_marginStart="2dp"
+            android:background="@drawable/bg_icon_btn"
+            android:padding="8dp"
+            android:src="@drawable/ic_globe"
+            android:tint="?attr/cNeon"
+            android:contentDescription="فتح في المتصفح"/>
+    </LinearLayout>
+
+    <!-- ================= شريط العنوان ================= -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_input_field"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginTop="10dp"
+        android:paddingStart="12dp"
+        android:paddingEnd="5dp"
+        android:minHeight="44dp">
+
+        <ImageView
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@drawable/ic_globe"
+            android:tint="?attr/cMuted2"
+            android:contentDescription="العنوان"/>
+
+        <EditText
+            android:id="@+id/hvUrl"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:background="@null"
+            android:hint="اكتب رابط صفحة…"
+            android:textColor="?attr/cText"
+            android:textColorHint="?attr/cMuted2"
+            android:textSize="12.5sp"
+            android:inputType="textUri"
+            android:imeOptions="actionGo"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:includeFontPadding="false"
+            android:paddingTop="11dp"
+            android:paddingBottom="11dp"/>
+
+        <TextView
+            android:id="@+id/hvGo"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:gravity="center"
+            android:text="↵"
+            android:textColor="?attr/cNeon"
+            android:textSize="15sp"
+            android:background="@drawable/bg_icon_btn"
+            android:contentDescription="تحميل"/>
+    </LinearLayout>
+
+    <!-- ================= شريط التحميل ================= -->
+    <ProgressBar
+        android:id="@+id/hvProgress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="2.5dp"
+        android:max="100"
+        android:progress="0"
+        android:progressTint="?attr/cNeon"
+        android:progressBackgroundTint="@android:color/transparent"/>
+
+    <!-- ================= منطقة العرض ================= -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <WebView
+            android:id="@+id/hvWeb"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+
+        <ScrollView
+            android:id="@+id/hvSrcWrap"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_app"
+            android:fillViewport="true"
+            android:scrollbars="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/hvSource"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="14dp"
+                android:typeface="monospace"
+                android:textColor="?attr/cText2"
+                android:textSize="11sp"
+                android:lineSpacingExtra="2dp"
+                android:textIsSelectable="true"/>
+        </ScrollView>
+
+        <TextView
+            android:id="@+id/hvError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="26dp"
+            android:gravity="center"
+            android:background="@drawable/bg_error_box"
+            android:padding="16dp"
+            android:textColor="?attr/cErrorText"
+            android:textSize="12.5sp"
+            android:lineSpacingExtra="3dp"
+            android:visibility="gone"/>
+    </FrameLayout>
+
+    <!-- ================= الشريط السفلي ================= -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="52dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_tabbar"
+        android:paddingStart="8dp"
+        android:paddingEnd="10dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp">
+
+        <ImageButton
+            android:id="@+id/hvNavBack"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:background="@drawable/bg_icon_btn"
+            android:padding="8dp"
+            android:src="@drawable/ic_back"
+            android:tint="?attr/cText2"
+            android:contentDescription="رجوع في الصفحة"/>
+
+        <ImageButton
+            android:id="@+id/hvFwd"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:layout_marginStart="2dp"
+            android:background="@drawable/bg_icon_btn"
+            android:padding="8dp"
+            android:src="@drawable/ic_arrow_down"
+            android:rotation="180"
+            android:tint="?attr/cText2"
+            android:contentDescription="تقدّم"/>
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="20dp"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:background="?attr/cLine"/>
+
+        <TextView
+            android:id="@+id/hvZoomOut"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:gravity="center"
+            android:text="−"
+            android:textColor="?attr/cText2"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:background="@drawable/bg_icon_btn"
+            android:contentDescription="تصغير"/>
+
+        <TextView
+            android:id="@+id/hvZoom"
+            android:layout_width="48dp"
+            android:layout_height="32dp"
+            android:gravity="center"
+            android:text="100%"
+            android:textColor="?attr/cNeon"
+            android:textSize="10.5sp"
+            android:textStyle="bold"
+            android:background="@drawable/bg_icon_btn"
+            android:contentDescription="نسبة التكبير"/>
+
+        <TextView
+            android:id="@+id/hvZoomIn"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:gravity="center"
+            android:text="+"
+            android:textColor="?attr/cText2"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:background="@drawable/bg_icon_btn"
+            android:contentDescription="تكبير"/>
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1"/>
+
+        <TextView
+            android:id="@+id/hvEdit"
+            android:layout_width="wrap_content"
+            android:layout_height="34dp"
+            android:layout_marginEnd="8dp"
+            android:gravity="center"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:background="@drawable/bg_chip"
+            android:text="✏️  تحرير"
+            android:textColor="?attr/cText2"
+            android:textSize="11sp"/>
+
+        <TextView
+            android:id="@+id/hvOpen"
+            android:layout_width="wrap_content"
+            android:layout_height="34dp"
+            android:gravity="center"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:background="@drawable/bg_chip"
+            android:text="🌐  فتح خارجي"
+            android:textColor="?attr/cText2"
+            android:textSize="11sp"/>
+    </LinearLayout>
+</LinearLayout>

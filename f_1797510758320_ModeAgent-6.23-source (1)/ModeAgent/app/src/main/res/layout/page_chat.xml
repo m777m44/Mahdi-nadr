@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- شاشة المحادثة: القائمة + زر النزول + شاشة البداية -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent">
+
+    <ListView
+        android:id="@+id/msgList"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:clipToPadding="false"
+        android:divider="@null"
+        android:dividerHeight="7dp"
+        android:stackFromBottom="true"
+        android:transcriptMode="normal"
+        android:scrollbars="none"
+        android:listSelector="@android:color/transparent"/>
+
+    <ImageButton
+        android:id="@+id/fabDown"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="18dp"
+        android:layout_marginBottom="18dp"
+        android:background="@drawable/bg_fab"
+        android:padding="11dp"
+        android:src="@drawable/ic_arrow_down"
+        android:tint="?attr/cOnBrand"
+        android:contentDescription="نزول لآخر رسالة"
+        android:elevation="8dp"
+        android:visibility="gone"/>
+
+    <!-- ============ شاشة بداية المحادثة ============ -->
+    <ScrollView
+        android:id="@+id/chatEmptyScroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="none"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:id="@+id/chatEmpty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:layout_gravity="center"
+            android:layout_marginStart="18dp"
+            android:layout_marginEnd="18dp"
+            android:padding="18dp"
+            android:background="@drawable/bg_glass"
+            android:elevation="3dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="76dp"
+                android:layout_height="76dp"
+                android:background="@drawable/bg_avatar_round"
+                android:gravity="center"
+                android:text="✦"
+                android:textColor="?attr/cNeon"
+                android:textSize="32sp"
+                android:includeFontPadding="false"
+                android:elevation="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="ابدأ أي حاجة"
+                android:textColor="?attr/cText"
+                android:textSize="19sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                android:lineSpacingExtra="5dp"
+                android:text="اكتب طلبك تحت — أو اختار بداية جاهزة من دول.\nبيتبني أي تطبيق ويتبعتلك كـ APK جاهز."
+                android:textColor="?attr/cMuted2"
+                android:textSize="12.5sp"/>
+
+            <!-- ===== بدايات سريعة ===== -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/chatStart1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/bg_row"
+                    android:padding="11dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <TextView
+                        android:layout_width="34dp"
+                        android:layout_height="34dp"
+                        android:background="@drawable/bg_avatar"
+                        android:gravity="center"
+                        android:text="🎨"
+                        android:textSize="16sp"
+                        android:includeFontPadding="false"/>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="10dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="تطبيق بواجهة مميزة"
+                            android:textColor="?attr/cText"
+                            android:textSize="13sp"
+                            android:textStyle="bold"/>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:text="هوية بصرية · أيقونة · أزرار · اتجاهين مختلفين"
+                            android:textColor="?attr/cMuted2"
+                            android:textSize="10.5sp"
+                            android:maxLines="2"/>
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:src="@drawable/ic_back"
+                        android:rotation="180"
+                        android:tint="?attr/cMuted2"
+                        android:contentDescription="ابدأ"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/chatStart2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/bg_row"
+                    android:padding="11dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <TextView
+                        android:layout_width="34dp"
+                        android:layout_height="34dp"
+                        android:background="@drawable/bg_avatar"
+                        android:gravity="center"
+                        android:text="⚡"
+                        android:textSize="16sp"
+                        android:includeFontPadding="false"/>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="10dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="تطبيق عملي شغّال"
+                            android:textColor="?attr/cText"
+                            android:textSize="13sp"
+                            android:textStyle="bold"/>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:text="وظيفة حقيقية بتفتح وتعمل من غير أخطاء"
+                            android:textColor="?attr/cMuted2"
+                            android:textSize="10.5sp"
+                            android:maxLines="2"/>
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:src="@drawable/ic_back"
+                        android:rotation="180"
+                        android:tint="?attr/cMuted2"
+                        android:contentDescription="ابدأ"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/chatStart3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/bg_row"
+                    android:padding="11dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <TextView
+                        android:layout_width="34dp"
+                        android:layout_height="34dp"
+                        android:background="@drawable/bg_avatar"
+                        android:gravity="center"
+                        android:text="📎"
+                        android:textSize="16sp"
+                        android:includeFontPadding="false"/>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="10dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="حلّل ملف أو صورة"
+                            android:textColor="?attr/cText"
+                            android:textSize="13sp"
+                            android:textStyle="bold"/>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:text="ارفع سورس أو APK أو مستند وحلّله"
+                            android:textColor="?attr/cMuted2"
+                            android:textSize="10.5sp"
+                            android:maxLines="2"/>
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:src="@drawable/ic_back"
+                        android:rotation="180"
+                        android:tint="?attr/cMuted2"
+                        android:contentDescription="ابدأ"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/chatStart4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/bg_row"
+                    android:padding="11dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <TextView
+                        android:layout_width="34dp"
+                        android:layout_height="34dp"
+                        android:background="@drawable/bg_avatar"
+                        android:gravity="center"
+                        android:text="💡"
+                        android:textSize="16sp"
+                        android:includeFontPadding="false"/>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="10dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="اقترح أفكار مختلفة"
+                            android:textColor="?attr/cText"
+                            android:textSize="13sp"
+                            android:textStyle="bold"/>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:text="3 أفكار بوصف وأيقونة لكل واحدة"
+                            android:textColor="?attr/cMuted2"
+                            android:textSize="10.5sp"
+                            android:maxLines="2"/>
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:src="@drawable/ic_back"
+                        android:rotation="180"
+                        android:tint="?attr/cMuted2"
+                        android:contentDescription="ابدأ"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/chatCta"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_btn_primary"
+                android:gravity="center"
+                android:paddingStart="22dp"
+                android:paddingEnd="22dp"
+                android:text="✍️ اكتب طلبك وابدأ"
+                android:textColor="?attr/cOnBrand"
+                android:textSize="13sp"
+                android:textStyle="bold"/>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

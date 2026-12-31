@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- رسالة الوكيل أو المرشد — فقاعة + شريط إجراءات -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="right">
+
+    <LinearLayout
+        android:id="@+id/aiBubble"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/bg_bubble_ai"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="9dp"
+        android:paddingBottom="10dp">
+
+        <TextView
+            android:id="@+id/msgRole"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp"
+            android:background="@drawable/bg_pill"
+            android:paddingStart="7dp"
+            android:paddingEnd="7dp"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"
+            android:text="✦ الوكيل"
+            android:textColor="?attr/cNeon"
+            android:textSize="9sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/msgText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="?attr/cText"
+            android:textSize="14sp"
+            android:includeFontPadding="false"
+            android:lineSpacingExtra="3dp"
+            android:textIsSelectable="true"/>
+
+        <TextView
+            android:id="@+id/msgTyping"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="● ● ●"
+            android:textColor="?attr/cNeon"
+            android:textSize="10sp"
+            android:letterSpacing="0.15"
+            android:layout_marginTop="3dp"
+            android:visibility="gone"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/msgTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="4dp"
+            android:textColor="?attr/cMuted2"
+            android:textSize="9sp"
+            android:visibility="gone"/>
+
+        <ImageButton
+            android:id="@+id/msgCopy"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@android:color/transparent"
+            android:padding="6dp"
+            android:src="@drawable/ic_copy"
+            android:tint="?attr/cMuted2"
+            android:focusable="false"
+            android:contentDescription="نسخ نص الرسالة"/>
+    </LinearLayout>
+</LinearLayout>

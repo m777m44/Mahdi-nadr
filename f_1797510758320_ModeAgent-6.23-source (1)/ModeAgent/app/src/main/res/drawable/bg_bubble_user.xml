@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- فقاعة المستخدم: زجاج مصبوغ بالنيون -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient android:type="linear" android:angle="315"
+        android:startColor="?attr/cNeonTint" android:endColor="?attr/cNeonTint2"/>
+    <corners android:topLeftRadius="20dp" android:topRightRadius="20dp"
+             android:bottomLeftRadius="20dp" android:bottomRightRadius="7dp"/>
+    <stroke android:width="1dp" android:color="?attr/cNeonSoft"/>
+</shape>

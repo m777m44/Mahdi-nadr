@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- بطاقة الاستفتاء: زجاج بحلقة نيون -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient android:type="linear" android:angle="270"
+        android:startColor="?attr/cGlass" android:endColor="?attr/cGlass2"/>
+    <corners android:topLeftRadius="20dp" android:topRightRadius="20dp"
+             android:bottomLeftRadius="20dp" android:bottomRightRadius="7dp"/>
+    <stroke android:width="1.5dp" android:color="?attr/cNeonSoft"/>
+</shape>

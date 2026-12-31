@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:paddingTop="14dp"
+        android:paddingBottom="30dp">
+
+        <!-- ============ بطاقة الحساب ============ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/bg_card"
+            android:elevation="2dp"
+            android:padding="14dp"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/setAccIcon"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_avatar_round"
+                android:gravity="center"
+                android:text="✅"
+                android:textSize="20sp"
+                android:includeFontPadding="false"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="13dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/setEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="—"
+                    android:textColor="?attr/cText"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:maxLines="1"
+                    android:ellipsize="middle"/>
+
+                <TextView
+                    android:id="@+id/setStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:text="متصل بالسيرفر"
+                    android:textColor="?attr/cNeon"
+                    android:textSize="10.5sp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ============ الحساب والسيرفر ============ -->
+        <TextView
+            style="@style/SectionLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="الحساب والسيرفر"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:elevation="2dp"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="السيرفر"
+                android:textColor="?attr/cMuted2"
+                android:textSize="10.5sp"
+                android:letterSpacing="0.03"/>
+
+            <EditText
+                android:id="@+id/setServer"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/bg_input_field"
+                android:textColor="?attr/cText"
+                android:textColorHint="?attr/cMuted2"
+                android:textSize="13sp"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:inputType="textUri"
+                android:maxLines="1"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="باسورد الحساب (إجباري)"
+                android:textColor="?attr/cMuted2"
+                android:textSize="10.5sp"
+                android:letterSpacing="0.03"/>
+
+            <EditText
+                android:id="@+id/setPass"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/bg_input_field"
+                android:hint="باسوردك"
+                android:textColorHint="?attr/cMuted2"
+                android:textColor="?attr/cText"
+                android:textSize="13sp"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:inputType="textPassword"
+                android:maxLines="1"/>
+
+            <TextView
+                android:id="@+id/setDevice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="—"
+                android:textColor="?attr/cMuted2"
+                android:textSize="9.5sp"
+                android:fontFamily="monospace"/>
+
+            <TextView
+                android:id="@+id/btnSave"
+                style="@style/BtnPrimary"
+                android:layout_width="match_parent"
+                android:layout_marginTop="15dp"
+                android:textSize="14sp"
+                android:text="حفظ + دخول"/>
+        </LinearLayout>
+
+        <!-- ============ المحادثات ============ -->
+        <TextView
+            style="@style/SectionLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="المحادثات والحساب"/>
+
+        <LinearLayout
+            android:id="@+id/setConvsGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"/>
+
+        <!-- ============ المظهر ============ -->
+        <TextView
+            style="@style/SectionLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="المظهر والسلوك"/>
+
+        <LinearLayout
+            android:id="@+id/setLookGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"/>
+
+        <!-- ============ أدوات ============ -->
+        <TextView
+            style="@style/SectionLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="أدوات وتشخيص"/>
+
+        <LinearLayout
+            android:id="@+id/setToolsGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"/>
+
+        <!-- ============ التكاملات ============ -->
+        <TextView
+            style="@style/SectionLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="التكاملات"/>
+
+        <LinearLayout
+            android:id="@+id/setIntegrationsGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"/>
+
+        <TextView
+            android:id="@+id/setVersion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center"
+            android:text="Mode Agent"
+            android:textColor="?attr/cMuted2"
+            android:textSize="10.5sp"
+            android:letterSpacing="0.08"/>
+    </LinearLayout>
+</ScrollView>
