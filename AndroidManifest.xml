@@ -2,7 +2,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.mahdi.nadir.pro">
     <uses-permission android:name="android.permission.INTERNET"/>
-    <application android:label="Nadir Pro - Mode Agent"
+    <application android:label="MAHDI-AI-PRO"
         android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
         android:hardwareAccelerated="true"
         android:allowBackup="false">
