@@ -107,7 +107,7 @@ public class Main extends Activity {
             TextView label = (TextView) tab.getChildAt(1);
             boolean active = i == index;
             icon.setText(active ? "●" : "○");
-            int color = active ? getColor(i) : Color.parseColor("#64748B");
+            int color = active ? tabColor(i) : Color.parseColor("#64748B");
             icon.setTextColor(color);
             label.setTextColor(color);
         }
@@ -122,7 +122,7 @@ public class Main extends Activity {
         }
     }
 
-    private int getColor(int i) {
+    private int tabColor(int i) {
         int[] colors = {0xFF22D3EE, 0xFF10B981, 0xFFEF4444, 0xFF8B5CF6, 0xFF6366F1};
         return colors[i];
     }
@@ -235,7 +235,7 @@ public class Main extends Activity {
 
         String[] modes = {
             "الوضع العادي", "أداء طبيعي واستهلاك منخفض للموارد",
-            "وضع التurbo", "أقصى سرعة وأداء للتطبيقات الثقيلة",
+            "وضع Turbo", "أقصى سرعة وأداء للتطبيقات الثقيلة",
             "وضع التوفير", "تقليل استهلاك البطارية والمعالج",
             "وضع المطور", "أدوات تصحيح الأخطاء والتطوير المتقدمة",
             "وضع المراقبة", "مراقبة النظام والأداء في الوقت الفعلي",
